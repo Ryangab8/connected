@@ -375,6 +375,30 @@
       "first_seen": "2026-11-10"
     },
     {
+      "salary": "£15.35-£17.95 per hour",
+      "salary_gbp": 29932,
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-11-29",
+      "title": "Laboratory Assistant & Manufacturing Technician",
+      "employer": "Industrial Research & Technology Ltd.",
+      "location": "Lisburn, County Antrim",
+      "region": "ni",
+      "contract": "Full-time or part-time, permanent",
+      "posted": "2026-11-25",
+      "setting": "desk",
+      "requirements": [
+        "A-level or equivalent in Chemistry, Biology or a related science",
+        "Comfortable following written procedures",
+        "Accurate record keeping and attention to detail"
+      ],
+      "about": "Makes and tests dental products, with routine quality control testing, calibration and documentation under ISO9001; full training given.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aa7lvwjhl9k9",
+      "source": "Indeed"
+    },
+    {
       "title": "Scientific Officer, Inorganic Chemistry (DAERA Water Chemistry)",
       "employer": "DAERA via JDR Recruitment",
       "location": "Lisburn, County Antrim",
@@ -513,6 +537,171 @@
       "how_to_apply": "Search NIJobs for \"Biomedical Lab Assistant - Band 3\" (MCS Group) and apply on the listing",
       "url": "https://www.nijobs.com/#biomedical-lab-assistant-band3-mcs-londonderry",
       "source": "NIJobs alert"
+    },
+    {
+      "salary": null,
+      "salary_gbp": null,
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-11-29",
+      "title": "Store Manager (Sunnyside Street)",
+      "employer": "Winemark the Winemerchant Limited",
+      "location": "Belfast",
+      "region": "ni",
+      "contract": "Full-time, permanent",
+      "posted": "2026-11-24",
+      "setting": "mixed",
+      "requirements": [
+        "5 GCSEs including English and Maths, or 1 year of retail or customer-focused supervisory experience",
+        "1 year in a customer-focused environment",
+        "Commitment to complete WSET Level 3",
+        "Valid driving licence and access to a car"
+      ],
+      "about": "Runs a Belfast wine shop and leads its sales team, covering stock, cash, health and safety and staff training; includes Friday or Saturday closing shifts.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aasr7pt9vtnb",
+      "source": "Indeed"
+    },
+    {
+      "salary": "About £30,000 (stated in the advert title)",
+      "salary_gbp": 30000,
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-11-29",
+      "title": "Assistant Store Manager (Retail)",
+      "employer": "Sigmar Recruitment (retail client)",
+      "location": "Belfast",
+      "region": "ni",
+      "contract": "Full-time, permanent",
+      "posted": "2026-11-24",
+      "setting": "mixed",
+      "requirements": [
+        "Previous supervisor, team leader or assistant manager experience in retail",
+        "Leadership and customer service skills",
+        "Flexible rota including weekends"
+      ],
+      "about": "Supports the store manager in a busy Belfast retail shop: leads the team, monitors stock and keeps health and safety standards.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aah2m8rk6bjh",
+      "source": "Indeed"
+    },
+    {
+      "salary": "£15.00-£15.50 per hour",
+      "salary_gbp": null,
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-11-29",
+      "title": "Team Leader / Supervisor",
+      "employer": "Norman Watt & Son (Watts Garage)",
+      "location": "Ballyclare, County Antrim",
+      "region": "ni",
+      "contract": "Permanent, 16 to 42.5 hours a week",
+      "posted": "2026-11-25",
+      "setting": "mixed",
+      "requirements": [
+        "Previous experience in a customer-focused retail environment",
+        "At least 6 months of supervisory or team leadership experience",
+        "Flexibility across seven days, including early and late shifts"
+      ],
+      "about": "Leads the shift team in a community supermarket and forecourt: stock replenishment, cash handling and food safety compliance.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aa6d8l66qdcl",
+      "source": "Indeed"
+    },
+    {
+      "salary": null,
+      "salary_gbp": null,
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-11-29",
+      "title": "Supervisor (32 hours, flexible)",
+      "employer": "Søstrene Grene",
+      "location": "Belfast (Forestside)",
+      "region": "ni",
+      "contract": "Permanent, 32 hours a week",
+      "posted": "2026-11-23",
+      "setting": "mixed",
+      "requirements": [
+        "1 year as a retail supervisor",
+        "Right to work in the UK",
+        "Keyholder duties, cash handling and staff training"
+      ],
+      "about": "Supervises the shop floor, trains new starters and handles deliveries, cashing up and keyholding in a Belfast homeware store.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aa9qq72zrspt",
+      "source": "Indeed"
+    },
+    {
+      "salary": "£28,000-£32,000",
+      "salary_gbp": 28000,
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-11-29",
+      "title": "Customer Service Administrator",
+      "employer": "McCulla Ireland Limited",
+      "location": "Lisburn, County Antrim",
+      "region": "ni",
+      "contract": "Full-time, permanent (Mon-Fri 9am-6pm)",
+      "posted": "2026-11-18",
+      "setting": "desk",
+      "requirements": [
+        "Proven record in a busy administrative role, ideally customer service",
+        "Strong Microsoft Office skills (Word, Excel, Outlook)",
+        "Attention to detail with manifests and reports"
+      ],
+      "about": "Handles customer queries and complaints, checks transport manifests and produces daily and weekly client reports for a logistics company.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aa9h6y2ycp88",
+      "source": "Indeed"
+    },
+    {
+      "salary": "£27,485-£30,162",
+      "salary_gbp": 27485,
+      "closes": "2026-12-02",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-11-29",
+      "title": "Information Officer, Band 4",
+      "employer": "Belfast Health and Social Care Trust",
+      "location": "Belfast (Knockbracken Healthcare Park)",
+      "region": "ni",
+      "contract": "Temporary",
+      "posted": "2026-11-25",
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Administrative information role in a Belfast health trust; the full job description is only in the HSC application portal.",
+      "how_to_apply": "Apply online through the HSC portal (button on the LinkedIn listing) by 4:30pm on 2 December 2026",
+      "url": "https://uk.linkedin.com/jobs/view/bhsct-information-officer-band-4-at-belfast-health-and-social-care-trust-4493447607",
+      "source": "LinkedIn alert"
+    },
+    {
+      "salary": "£31,049-£37,796",
+      "salary_gbp": 31049,
+      "closes": "2026-12-10",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-11-29",
+      "title": "Business Support Officer, Band 5",
+      "employer": "Belfast Health and Social Care Trust",
+      "location": "Belfast (Belfast City Hospital)",
+      "region": "ni",
+      "contract": "Permanent, full-time",
+      "posted": "2026-11-26",
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Business support role at Belfast City Hospital; the full job description is only in the HSC application portal.",
+      "how_to_apply": "Apply online through the HSC portal (button on the LinkedIn listing) by 4:30pm on 10 December 2026",
+      "url": "https://uk.linkedin.com/jobs/view/bhsct-business-support-officer-band-5-at-belfast-health-and-social-care-trust-4493846308",
+      "source": "LinkedIn alert"
     }
   ]
 }
