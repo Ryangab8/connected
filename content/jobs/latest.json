@@ -21,6 +21,7 @@
       "how_to_apply": "Apply with an up-to-date CV through the Indeed listing",
       "url": "https://to.indeed.com/aayl242g4z9b",
       "source": "Indeed",
+      "category": "Civil service",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-26"
@@ -46,6 +47,7 @@
       "how_to_apply": "Apply through the Indeed listing",
       "url": "https://to.indeed.com/aaw9jfwdfqg6",
       "source": "Indeed",
+      "category": "Environmental and lab",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-15"
@@ -71,6 +73,7 @@
       "how_to_apply": "Apply through the LinkedIn listing",
       "url": "https://ie.linkedin.com/jobs/view/ecologist-at-scott-cawley-ltd-4490879951",
       "source": "LinkedIn",
+      "category": "Conservation and ecology",
       "healthcare": false,
       "gaps": [
         "GIS skills (a short QGIS course covers this)",
@@ -98,6 +101,7 @@
       "source": "GreenJobs.ie",
       "region": "ireland",
       "salary_gbp": null,
+      "category": "Environmental and lab",
       "healthcare": false,
       "first_seen": "2026-11-02",
       "gaps": []
@@ -122,6 +126,7 @@
       "source": "GreenJobs.ie",
       "region": "ireland",
       "salary_gbp": null,
+      "category": "Environmental and lab",
       "healthcare": false,
       "first_seen": "2026-11-02",
       "gaps": []
@@ -144,6 +149,7 @@
       "how_to_apply": "Search NIJobs for \"Quality Sampling and Testing Technician\" (Devenish Nutrition Ltd) and apply on the listing",
       "url": "https://www.nijobs.com/#quality-sampling-testing-technician-devenish",
       "source": "NIJobs alert",
+      "category": "Environmental and lab",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-03"
@@ -168,6 +174,7 @@
       "how_to_apply": "Apply online through the listing by 12 noon on 2 December 2026",
       "url": "https://to.indeed.com/aalnlprs7rth",
       "source": "Indeed",
+      "category": "Environmental and lab",
       "healthcare": false,
       "gaps": [
         "Irish driving licence (exchange of her UK licence)"
@@ -192,6 +199,7 @@
       "how_to_apply": "Search NIJobs for \"Higher Scientific Officer\" (Agri-Food and Biosciences Institute (AFBI)) and apply on the listing",
       "url": "https://www.nijobs.com/#higher-scientific-officer-afbi",
       "source": "NIJobs alert",
+      "category": "Environmental and lab",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-03"
@@ -214,6 +222,7 @@
       "how_to_apply": "Search NIJobs for \"Waste Water Scientific Officer\" (MCS Group) and apply on the listing",
       "url": "https://www.nijobs.com/#waste-water-scientific-officer-mcs-group",
       "source": "NIJobs alert",
+      "category": "Environmental and lab",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-03"
@@ -236,6 +245,7 @@
       "how_to_apply": "Search NIJobs for \"Sample/Laboratory Administrator\" (Beyond HR) and apply on the listing",
       "url": "https://www.nijobs.com/#sample-laboratory-administrator-beyond-hr",
       "source": "NIJobs alert",
+      "category": "Environmental and lab",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-04"
@@ -258,6 +268,7 @@
       "how_to_apply": "Search NIJobs for \"Clinical Lab Analyst\" (Randox Laboratories, job ref 26N/LANS) and apply on the listing",
       "url": "https://www.nijobs.com/#clinical-lab-analyst-randox",
       "source": "NIJobs alert",
+      "category": "Environmental and lab",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-11"
@@ -282,6 +293,7 @@
       "how_to_apply": "Apply on the listing, quoting ref 26N/SQCN",
       "url": "https://to.indeed.com/aaslvlcf2zpr",
       "source": "Indeed / NIJobs alert",
+      "category": "Environmental and lab",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-04"
@@ -304,6 +316,7 @@
       "how_to_apply": "Apply online through the HSC Trust portal via the LinkedIn listing; closes 1 December 2026, 4:30pm",
       "url": "https://uk.linkedin.com/jobs/view/bhsct-medical-laboratory-assistant-at-belfast-health-and-social-care-trust-4490808412",
       "source": "LinkedIn alert",
+      "category": "Environmental and lab",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-21"
@@ -326,6 +339,7 @@
       "how_to_apply": "Search NIJobs for \"Biomedical Lab Assistant\" (MCS Group) and apply on the listing",
       "url": "https://www.nijobs.com/#biomedical-lab-assistant-mcs-group",
       "source": "NIJobs alert",
+      "category": "Environmental and lab",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-03"
@@ -348,6 +362,7 @@
       "how_to_apply": "Search NIJobs for \"Milk Intake Laboratory Technician\" (Dale Farm Ltd) and apply on the listing",
       "url": "https://www.nijobs.com/#milk-intake-laboratory-technician-dale-farm",
       "source": "NIJobs alert",
+      "category": "Environmental and lab",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-03"
@@ -370,6 +385,7 @@
       "how_to_apply": "Search NIJobs for \"Science Placement\" (Randox Laboratories, job ref 27N/PLCS) and apply on the listing",
       "url": "https://www.nijobs.com/#science-placement-randox",
       "source": "NIJobs alert",
+      "category": "Environmental and lab",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-10"
@@ -378,6 +394,7 @@
       "salary": "£15.35-£17.95 per hour",
       "salary_gbp": 29932,
       "closes": null,
+      "category": "Environmental and lab",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-29",
@@ -418,6 +435,7 @@
       "how_to_apply": "Apply with an up-to-date CV through the Indeed listing",
       "url": "https://to.indeed.com/aayt9xb26h2j",
       "source": "Indeed",
+      "category": "Civil service",
       "healthcare": false,
       "gaps": [
         "One year of chemical analysis experience (degree lab work and her AFBI internship may count; check with the recruiter)"
@@ -444,6 +462,7 @@
       "how_to_apply": "Apply with an up-to-date CV through the Indeed listing",
       "url": "https://to.indeed.com/aacq6lmlz42k",
       "source": "Indeed",
+      "category": "Civil service",
       "healthcare": false,
       "gaps": [
         "One year of chemical analysis experience (degree lab work and her AFBI internship may count; check with the recruiter)"
@@ -468,6 +487,7 @@
       "how_to_apply": "Apply through the NIJobs listing",
       "url": "https://www.nijobs.com/#external-affairs-officer-national-trust",
       "source": "NIJobs",
+      "category": "Charity and fundraising",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-23"
@@ -476,6 +496,7 @@
       "salary_gbp": null,
       "posted": null,
       "closes": null,
+      "category": "Data and analysis",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-28",
@@ -498,6 +519,7 @@
       "salary_gbp": 27000,
       "posted": null,
       "closes": null,
+      "category": "Environmental and lab",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-28",
@@ -520,6 +542,7 @@
       "salary_gbp": 24937,
       "posted": null,
       "closes": null,
+      "category": "Environmental and lab",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-28",
@@ -542,6 +565,7 @@
       "salary": null,
       "salary_gbp": null,
       "closes": null,
+      "category": "Management and team leading",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-29",
@@ -567,6 +591,7 @@
       "salary": "About £30,000 (stated in the advert title)",
       "salary_gbp": 30000,
       "closes": null,
+      "category": "Management and team leading",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-29",
@@ -591,6 +616,7 @@
       "salary": "£15.00-£15.50 per hour",
       "salary_gbp": null,
       "closes": null,
+      "category": "Management and team leading",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-29",
@@ -615,6 +641,7 @@
       "salary": null,
       "salary_gbp": null,
       "closes": null,
+      "category": "Management and team leading",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-29",
@@ -639,6 +666,7 @@
       "salary": "£28,000-£32,000",
       "salary_gbp": 28000,
       "closes": null,
+      "category": "Customer service",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-29",
@@ -663,6 +691,7 @@
       "salary": "£27,485-£30,162",
       "salary_gbp": 27485,
       "closes": "2026-12-02",
+      "category": "Admin and office",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-29",
@@ -685,6 +714,7 @@
       "salary": "£31,049-£37,796",
       "salary_gbp": 31049,
       "closes": "2026-12-10",
+      "category": "Admin and office",
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-29",

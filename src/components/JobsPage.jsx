@@ -13,6 +13,13 @@ const SETTING = {
   desk: { label: 'Desk-based', color: '#5c3d7a', bg: '#ece8f5' },
 };
 const REGION = { ni: 'Belfast and NI', ireland: 'Rest of Ireland', remote: 'Remote' };
+// `category` is one of these, set by the daily run; the Type filter only shows categories with open roles.
+const CATEGORIES = [
+  'Conservation and ecology', 'Environmental and lab', 'Civil service', 'Management and team leading',
+  'Retail and shop work', 'Coffee shop and hospitality', 'Delivery and driving', 'Admin and office',
+  'Data and analysis', 'Customer service', 'Charity and fundraising', 'Other',
+];
+const presentCategories = CATEGORIES.filter(c => feed.jobs.some(j => j.category === c));
 const SORTS = {
   fit: { label: 'Best fit', fn: () => 0 },
   salary: { label: 'Salary', fn: (a, b) => (b.salary_gbp ?? -1) - (a.salary_gbp ?? -1) },
@@ -27,6 +34,7 @@ export default function JobsPage() {
   const [setting, setSetting] = useState('all');
   const [region, setRegion] = useState('all');
   const [perks, setPerks] = useState('all');
+  const [category, setCategory] = useState('all');
 
   useEffect(() => {
     const meta = document.createElement('meta');
@@ -39,8 +47,8 @@ export default function JobsPage() {
   const jobs = useMemo(() => feed.jobs
     .map((job, i) => ({ ...job, rank: i + 1 }))
     .filter(j => (setting === 'all' || j.setting === setting) && (region === 'all' || j.region === region)
-      && (perks === 'all' || j.healthcare))
-    .sort((a, b) => SORTS[sort].fn(a, b) || a.rank - b.rank), [sort, setting, region, perks]);
+      && (perks === 'all' || j.healthcare) && (category === 'all' || j.category === category))
+    .sort((a, b) => SORTS[sort].fn(a, b) || a.rank - b.rank), [sort, setting, region, perks, category]);
 
   const updated = new Date(`${feed.updated}T12:00:00`).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
   const newCount = feed.jobs.filter(j => j.first_seen === feed.updated).length;
@@ -55,6 +63,9 @@ export default function JobsPage() {
 
       <div className="jb-controls">
         <Chips label="Sort" value={sort} onChange={setSort} options={Object.entries(SORTS).map(([v, s]) => [v, s.label])} />
+        {presentCategories.length > 0 && (
+          <Chips label="Type" value={category} onChange={setCategory} options={[['all', 'All'], ...presentCategories.map(c => [c, c])]} />
+        )}
         <Chips label="Work" value={setting} onChange={setSetting} options={[['all', 'All'], ...Object.entries(SETTING).map(([v, s]) => [v, s.label])]} />
         <Chips label="Where" value={region} onChange={setRegion} options={[['all', 'All'], ...Object.entries(REGION)]} />
         <Chips label="Perks" value={perks} onChange={setPerks} options={[['all', 'All'], ['healthcare', 'Private healthcare']]} />
@@ -93,6 +104,7 @@ function Job({ job, isNew }) {
         <div className="jb-where">{job.employer} · {job.location}</div>
         <div className="jb-tags">
           {isNew && <span className="jb-tag jb-new">New</span>}
+          {job.category && <span className="jb-tag jb-cat">{job.category}</span>}
           {job.healthcare && <span className="jb-tag jb-health">Private healthcare</span>}
           {setting && <span className="jb-tag" style={{ color: setting.color, background: setting.bg }}>{setting.label}</span>}
           {facts.map(f => <span key={f} className="jb-tag">{f}</span>)}
@@ -137,6 +149,7 @@ function Styles() {
       .jb-tag { font-size: 0.8rem; padding: 3px 10px; border-radius: 12px; background: #f1f0ec; color: #3d4a3a; }
       .jb-new { background: #2d6a4f; color: #ffffff; font-weight: 600; }
       .jb-health { background: #1e4d8c; color: #ffffff; font-weight: 600; }
+      .jb-cat { background: #ffffff; border: 1px solid #c9d2c6; color: #2d5016; font-weight: 600; }
       .jb-gap { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid #c8760a; background: #fef3e2; border-radius: 6px; font-size: 0.9rem; color: #5a3d00; line-height: 1.5; }
       .jb-about { margin: 0 0 8px; line-height: 1.55; font-size: 0.95rem; }
       .jb-reqs { margin: 0 0 10px; padding-left: 18px; line-height: 1.55; font-size: 0.9rem; color: #3d4a3a; }
