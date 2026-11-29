@@ -70,10 +70,10 @@ Search broadly and rank by overall fit. Confirmed by Ryan on 2026-11-01.
   Ireland, or fully remote for a UK employer that accepts NI-based staff, that she is likely to get an
   interview for, in any field (retail and store management, team leading, operations, admin, data,
   customer service, fundraising, lab and QC). These rank below environment roles.
-- Applications (added by Emily on 2026-11-28, widened 2026-11-29): Claude drafts applications in her
-  Gmail drafts, up to 10 a day, for every listed role where she meets every essential criterion, in any
-  field. Emily filters from the drafts. Ecological consultancy roles are flagged for her to decide first.
-  Claude never submits an application; Emily applies herself.
+- Applications (added by Emily on 2026-11-28, changed 2026-11-29): Emily picks which jobs get a draft,
+  by replying to the morning email with job numbers ("draft 1 and 4") or by asking Claude. Claude then
+  saves the drafts in her Gmail drafts, up to 10 a day, and emails her when they're ready. Nothing is
+  drafted unasked. Claude never submits an application; Emily applies herself.
 - Contracts: full-time preferred. Part-time, fixed-term and seasonal are fine.
 - Salary: no floor. Show the salary on every listing where it is given.
 - Seniority: graduate, entry level and assistant roles.
