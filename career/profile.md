@@ -66,6 +66,10 @@ Search broadly and rank by overall fit. Confirmed by Ryan on 2026-11-01.
   (added by Emily on 2026-11-25). Entry grades: NICS AA, AO, EO II and EO I; UK Civil Service AA, AO
   and EO; Irish Clerical Officer and Executive Officer. Same location, remote and hybrid rules as above.
   Civil service roles outside her field rank below environment roles.
+- Applications (added by Emily on 2026-11-28): Claude drafts applications in her Gmail drafts for
+  practical conservation roles, and for remote or hybrid roles that match her experience, when she meets
+  every essential criterion. Ecological consultancy roles are flagged for her to decide first. Claude
+  never submits an application; Emily applies herself.
 - Contracts: full-time preferred. Part-time, fixed-term and seasonal are fine.
 - Salary: no floor. Show the salary on every listing where it is given.
 - Seniority: graduate, entry level and assistant roles.

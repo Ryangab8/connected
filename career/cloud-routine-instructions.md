@@ -40,15 +40,30 @@ You are in a fresh cloud clone of this repository (React/Vite site, deployed by 
    - Never guess a salary, date or requirement. No urgency labels.
    - Add new urls to content/jobs/seen.json.
    - content/jobs/emailed.json lists the urls already sent to Emily by email.
+   - content/jobs/drafted.json lists the urls that already have an application draft (step 8). Create it as [] if it doesn't exist.
 
 7. Run `npm run build`; it must pass. Commit only content/jobs with the message "Jobs: daily update YYYY-MM-DD" plus the line "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", then run `git pull --rebase origin main` and `git push origin main`. Push directly to main, never to a claude/ branch: the site only updates from main.
 
-8. If any role on the page is not yet in content/jobs/emailed.json, send ONE email from Emily's Gmail with the Gmail connector send_message (if the connector can't send, leave a draft and say so in your report):
+8. Application drafts. Put every role on the page into one of three groups:
+   - Ready to apply: practical conservation work (ranger, estate, countryside, habitat management, conservation officer or assistant, field surveyor and monitoring, nursery and tree work), and remote or hybrid roles whose work matches her past experience (lab work, biodiversity or environmental data, records, fundraising, admin or outreach at a conservation organisation). It must have no gaps: she meets every essential criterion now.
+   - Check with Emily first: any role at an ecological or environmental consultancy, or any consultant or consultancy ecologist role, whatever else it matches.
+   - Other matches: everything else.
+   For each "Ready to apply" role that is not in content/jobs/drafted.json, write an application draft, at most 5 a day, best fit first:
+   - Read the listing again and write what it asks for. If it asks for a CV and cover letter, or doesn't say, write a cover letter. If it asks for answers to essential criteria or a supporting statement, write those. For civil service roles, write one example per competency or essential criterion, each in the situation, task, action and result order, 250 words or fewer unless the listing sets another limit.
+   - Use only her real experience from career/profile.md and step 4. Never invent employers, dates, numbers, skills or results. Where a specific detail would help and you don't have it, leave a [square-bracket note] for Emily to fill in, for example "[number of volunteers you trained]".
+   - Plain, warm and specific to the employer and role. Under 350 words for a cover letter. Sign as Emily Moreland. No hype, no clichés.
+   - Save it as ONE Gmail draft with create_draft. NEVER send it. Address it to the employer's application email only when the listing says to apply by email; otherwise address it to emilymoreland9997@gmail.com. Subject: "Application: <title>, <employer>". Start the body with a short note for Emily (above a line): the listing link, how to apply, the closing date, and any [square-bracket notes] she needs to fill in. Put the cover letter or answers below the line.
+   - Add the url to content/jobs/drafted.json.
+   - Write application drafts ONLY in Gmail. Never put a draft, or any personal detail that isn't already in this repository, in a file in this repository, because the repository is public. drafted.json holds urls only.
+   - Never submit an application, fill in an application form, sign in or create an account anywhere. Emily applies herself.
+   After drafting, commit content/jobs/drafted.json ("Jobs: drafted YYYY-MM-DD"), then pull with rebase and push to main as in step 7.
+
+9. If any role on the page is not yet in content/jobs/emailed.json, send ONE email from Emily's Gmail with the Gmail connector send_message (if the connector can't send, leave a draft and say so in your report):
    - To emilymoreland9997@gmail.com, cc ryangabriele8@gmail.com.
    - Subject: "Your jobs for <Weekday D Month>: N new".
-   - htmlBody: "Morning Emily,", then the top 5 roles not yet emailed, in rank order (if there are more, say how many more are on the page). For each: the title linked to the listing, plus bullets for location · salary · contract · closing date; mostly outdoors, field and desk, or desk-based, with a few words on the work; "Private healthcare included" when it applies; "Needs first:" with any fixable gaps; "Needs:" with the key requirements; and "Apply:" with how to apply. Then a link to https://connectedbiodiversity.com/jobs ("all N open roles, with sorting and filters"). Sign off "Claude, running your job search".
+   - htmlBody: "Morning Emily,", then the roles not yet emailed in three sections, each in rank order: "Ready to apply (drafts in your Gmail)", "Check with you first (consultancy)" and "Other matches". Show at most 5 roles across all three sections, filling from the top section down, and say how many more are on the page. Under "Ready to apply", say for each role that its draft is in her Gmail drafts, or that it will be drafted tomorrow if today's limit of 5 was reached. Under "Check with you first", add one line: "Reply or tell Claude if you'd like a draft for any of these." Leave out any empty section. For each: the title linked to the listing, plus bullets for location · salary · contract · closing date; mostly outdoors, field and desk, or desk-based, with a few words on the work; "Private healthcare included" when it applies; "Needs first:" with any fixable gaps; "Needs:" with the key requirements; and "Apply:" with how to apply. Then a link to https://connectedbiodiversity.com/jobs ("all N open roles, with sorting and filters"). Sign off "Claude, running your job search".
    - Plain, friendly and short. No hype, no all-caps.
    - After sending, add the urls you included to content/jobs/emailed.json, then commit and push that file too ("Jobs: emailed YYYY-MM-DD").
    - If every role on the page has already been emailed, send nothing.
 
-9. Report in two lines: roles on the page, how many are new, how many you dropped as ineligible, whether the email was sent, and any source that failed, was rate-limited or was blocked by the network (403 host_not_allowed).
+10. Report in two lines: roles on the page, how many are new, how many you dropped as ineligible, how many application drafts you saved, whether the email was sent, and any source that failed, was rate-limited or was blocked by the network (403 host_not_allowed).
