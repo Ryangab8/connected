@@ -57,6 +57,10 @@ You are in a fresh cloud clone of this repository (React/Vite site, deployed by 
    - Write application drafts ONLY in Gmail. Never put a draft, or any personal detail that isn't already in this repository, in a file in this repository, because the repository is public. drafted.json holds urls only.
    - Never submit an application, fill in an application form, sign in or create an account anywhere. Emily applies herself.
    After drafting, commit content/jobs/drafted.json ("Jobs: drafted YYYY-MM-DD"), then pull with rebase and push to main as in step 7.
+   If you saved at least one draft today, send ONE short email with send_message, to emilymoreland9997@gmail.com ONLY (no cc), so she knows they are ready to look at:
+   - Subject: "N application drafts ready to check" (or "1 application draft ready to check").
+   - htmlBody: "Hi Emily," then one line per draft: the job title linked to the listing, the employer, the closing date, and how many [square-bracket notes] she needs to fill in. Then a link to her drafts, https://mail.google.com/mail/u/0/#drafts, and the line "Read each one, fill in the notes and edit it in your own words before you apply." Sign off "Claude, running your job search".
+   - If no drafts were saved today, send nothing for this step.
 
 9. If any role on the page is not yet in content/jobs/emailed.json, send ONE email from Emily's Gmail with the Gmail connector send_message (if the connector can't send, leave a draft and say so in your report):
    - To emilymoreland9997@gmail.com, cc ryangabriele8@gmail.com.
