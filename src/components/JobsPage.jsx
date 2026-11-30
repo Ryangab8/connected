@@ -19,18 +19,27 @@ const CATEGORIES = [
   'Retail and shop work', 'Coffee shop and hospitality', 'Delivery and driving', 'Admin and office',
   'Data and analysis', 'Customer service', 'Charity and fundraising', 'Other',
 ];
-const presentCategories = CATEGORIES.filter(c => feed.jobs.some(j => j.category === c));
+// Roles whose closing date has passed are hidden straight away, even before the next daily run
+// removes them. `rank` keeps the run's best-fit order. Dates compare as YYYY-MM-DD in local time.
+const pad = n => String(n).padStart(2, '0');
+const now = new Date();
+const TODAY = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+const OPEN_JOBS = feed.jobs
+  .map((job, i) => ({ ...job, rank: i + 1 }))
+  .filter(j => !j.closes || j.closes >= TODAY);
+const presentCategories = CATEGORIES.filter(c => OPEN_JOBS.some(j => j.category === c));
+// Closing soonest is the default, so the next deadlines are reviewed first; roles with no closing date follow, in best-fit order.
 const SORTS = {
+  closes: { label: 'Closing soonest', fn: (a, b) => (a.closes || '9999').localeCompare(b.closes || '9999') },
   fit: { label: 'Best fit', fn: () => 0 },
   salary: { label: 'Salary', fn: (a, b) => (b.salary_gbp ?? -1) - (a.salary_gbp ?? -1) },
-  closes: { label: 'Closing soonest', fn: (a, b) => (a.closes || '9999').localeCompare(b.closes || '9999') },
   newest: { label: 'Newest', fn: (a, b) => (b.first_seen || '').localeCompare(a.first_seen || '') },
 };
 
 const shortDate = iso => new Date(`${iso}T12:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
 
 export default function JobsPage() {
-  const [sort, setSort] = useState('fit');
+  const [sort, setSort] = useState('closes');
   const [setting, setSetting] = useState('all');
   const [region, setRegion] = useState('all');
   const [perks, setPerks] = useState('all');
@@ -44,21 +53,20 @@ export default function JobsPage() {
     return () => meta.remove();
   }, []);
 
-  const jobs = useMemo(() => feed.jobs
-    .map((job, i) => ({ ...job, rank: i + 1 }))
+  const jobs = useMemo(() => OPEN_JOBS
     .filter(j => (setting === 'all' || j.setting === setting) && (region === 'all' || j.region === region)
       && (perks === 'all' || j.healthcare) && (category === 'all' || j.category === category))
     .sort((a, b) => SORTS[sort].fn(a, b) || a.rank - b.rank), [sort, setting, region, perks, category]);
 
   const updated = new Date(`${feed.updated}T12:00:00`).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
-  const newCount = feed.jobs.filter(j => j.first_seen === feed.updated).length;
+  const newCount = OPEN_JOBS.filter(j => j.first_seen === feed.updated).length;
 
   return (
     <div className="jb-page">
       <Styles />
       <h1 className="jb-title">Jobs for Emily</h1>
       <p className="jb-lead">
-        {feed.jobs.length} open roles{newCount ? `, ${newCount} new today` : ''}. Updated {updated}. Numbers show overall fit; tap a title to open the listing and apply.
+        {OPEN_JOBS.length} open roles{newCount ? `, ${newCount} new today` : ''}. Updated {updated}. Closing soonest first, then roles with no closing date. Numbers show overall fit; tap a title to open the listing and apply.
       </p>
 
       <div className="jb-controls">
