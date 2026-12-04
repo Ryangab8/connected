@@ -13,6 +13,16 @@ const SETTING = {
   desk: { label: 'Desk-based', color: '#5c3d7a', bg: '#ece8f5' },
 };
 const REGION = { ni: 'Belfast and NI', ireland: 'Rest of Ireland', remote: 'Remote' };
+
+// Older runs stored NIJobs roles as made-up addresses like https://www.nijobs.com/#some-job-slug,
+// which only open the NIJobs home page. Send those to a NIJobs keyword search for the title and
+// employer instead, which lists the job first.
+function listingUrl(job) {
+  if (!/^https?:\/\/(www\.)?nijobs\.com\/?#/.test(job.url)) return job.url;
+  const employer = (job.employer || '').replace(/\(.*?\)/g, ' ');
+  const words = `${job.title} ${employer}`.replace(/[^\p{L}\p{N}&' ]+/gu, ' ').trim().split(/\s+/);
+  return `https://www.nijobs.com/ShowResults.aspx?Keywords=${words.map(encodeURIComponent).join('+')}`;
+}
 // `category` is one of these, set by the daily run; the Type filter only shows categories with open roles.
 const CATEGORIES = [
   'Conservation and ecology', 'Environmental and lab', 'Civil service', 'Management and team leading',
@@ -108,7 +118,7 @@ function Job({ job, isNew }) {
     <section className="jb-item">
       <div className="jb-rank">{job.rank}</div>
       <div className="jb-body">
-        <a className="jb-job" href={job.url} target="_blank" rel="noopener noreferrer">{job.title}</a>
+        <a className="jb-job" href={listingUrl(job)} target="_blank" rel="noopener noreferrer">{job.title}</a>
         <div className="jb-where">{job.employer} · {job.location}</div>
         <div className="jb-tags">
           {isNew && <span className="jb-tag jb-new">New</span>}
@@ -128,7 +138,7 @@ function Job({ job, isNew }) {
         )}
         <div className="jb-foot">
           <span>{job.how_to_apply}</span>
-          <a className="jb-btn" href={job.url} target="_blank" rel="noopener noreferrer">Open listing</a>
+          <a className="jb-btn" href={listingUrl(job)} target="_blank" rel="noopener noreferrer">Open listing</a>
         </div>
       </div>
     </section>
