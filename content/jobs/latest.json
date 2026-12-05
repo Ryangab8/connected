@@ -1,6 +1,84 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "jobs": [
+    {
+      "title": "Deputy Store Manager - Ballysillan",
+      "employer": "Lidl Northern Ireland",
+      "location": "Belfast (Ballysillan)",
+      "region": "ni",
+      "salary": "£33,000 rising to £40,000 after 3 years",
+      "salary_gbp": 33000,
+      "contract": "Permanent, full-time, shift patterns",
+      "posted": "2026-12-04",
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "A Levels or equivalent",
+        "Minimum 2 years' management experience in a fast-paced environment",
+        "Full driving licence",
+        "Flexibility to work varying shift patterns"
+      ],
+      "about": "Support the store manager with day-to-day running, stock levels, KPIs and leading the shop floor team.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aapjmq7cjvlq",
+      "source": "Indeed",
+      "category": "Management and team leading",
+      "healthcare": true,
+      "gaps": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "title": "Deputy Store Manager - Holywood",
+      "employer": "Lidl Northern Ireland",
+      "location": "Holywood, Belfast",
+      "region": "ni",
+      "salary": "£33,000 rising to £40,000 after 3 years",
+      "salary_gbp": 33000,
+      "contract": "Permanent, full-time, shift patterns",
+      "posted": "2026-12-04",
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "A Levels or equivalent",
+        "Minimum 2 years' management experience in a fast-paced environment",
+        "Full driving licence",
+        "Flexibility to work varying shift patterns"
+      ],
+      "about": "Support the store manager with day-to-day running, stock levels, KPIs and leading the shop floor team.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aanjztljxptj",
+      "source": "Indeed",
+      "category": "Management and team leading",
+      "healthcare": true,
+      "gaps": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "title": "Deputy Store Manager - Newtownards",
+      "employer": "Lidl Northern Ireland",
+      "location": "Newtownards",
+      "region": "ni",
+      "salary": "£33,000 rising to £40,000 after 3 years",
+      "salary_gbp": 33000,
+      "contract": "Permanent, full-time, shift patterns",
+      "posted": "2026-12-04",
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "A Levels or equivalent",
+        "Minimum 2 years' management experience in a fast-paced environment",
+        "Full driving licence",
+        "Flexibility to work varying shift patterns"
+      ],
+      "about": "Support the store manager with day-to-day running, stock levels, KPIs and leading the shop floor team.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aav8g4r8ynwp",
+      "source": "Indeed",
+      "category": "Management and team leading",
+      "healthcare": true,
+      "gaps": [],
+      "first_seen": "2026-12-05"
+    },
     {
       "title": "Customer Service Advisor",
       "employer": "EE",
@@ -25,6 +103,63 @@
       "healthcare": true,
       "gaps": [],
       "first_seen": "2026-12-02"
+    },
+    {
+      "title": "HR Administrator (9-month fixed term)",
+      "employer": "Energia Group NI Holdings Limited",
+      "location": "Hybrid: Belfast (Newforge Lane), 2 days in the office",
+      "region": "ni",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Fixed term, 9 months, full-time (37 hours)",
+      "posted": "2026-12-03",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Experience in an administrative or HR support role in a corporate environment",
+        "Accurate data entry and documentation",
+        "Experience with an HR system such as Workday, SAP or Bamboo",
+        "Proficient in Microsoft Office (Excel, Word, Outlook, PowerPoint)"
+      ],
+      "about": "Day-to-day HR systems and administrative support for the HR team; the advert encourages applicants who don't meet every requirement.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aazzl7nyc9ly",
+      "source": "Indeed",
+      "category": "Admin and office",
+      "healthcare": true,
+      "gaps": [
+        "HR system experience (Workday, SAP or similar); her LIMS and donor-database record-keeping is related"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "title": "PeacePlus Nature Lough Neagh Ranger",
+      "employer": "Lough Neagh Partnership",
+      "location": "Ballyronan, Lough Neagh",
+      "region": "ni",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Permanent (per NIJobs alert)",
+      "posted": null,
+      "closes": null,
+      "setting": "outdoors",
+      "requirements": [
+        "Relevant qualification or practical conservation experience",
+        "Strong wildlife identification skills",
+        "Valid driving licence and access to a vehicle (essential)",
+        "Comfortable with fieldwork, including boat-based work"
+      ],
+      "about": "Habitat restoration, wildlife monitoring and volunteer work at Killycolpy and Killywoolaghan Nature Reserves and Lough Neagh shoreline habitats.",
+      "how_to_apply": "Apply now link on the Northern Ireland Environment Link listing (goes to NIJobs)",
+      "url": "https://www.nienvironmentlink.org/opportunities/lough-neagh-partnership-peaceplus-nature-lough-neagh-ranger/",
+      "source": "NI Environment Link",
+      "category": "Conservation and ecology",
+      "healthcare": false,
+      "gaps": [
+        "Strong wildlife identification skills (the listing doesn't say how strong; check before applying)",
+        "Access to a vehicle (she has a full licence)"
+      ],
+      "first_seen": "2026-12-05"
     },
     {
       "title": "Invasive Species Field Officer",
@@ -285,6 +420,34 @@
         "Essential criteria not yet checked; read the candidate booklet (the listing mentions an experienced candidate could take a bigger role)"
       ],
       "first_seen": "2026-12-04"
+    },
+    {
+      "title": "Laboratory Technician (Microbiology)",
+      "employer": "Andersen Caledonia",
+      "location": "Belfast",
+      "region": "ni",
+      "salary": "£26,000 - £28,000",
+      "salary_gbp": 26000,
+      "contract": "Full-time, Tuesday to Saturday per the application form",
+      "posted": "2026-12-04",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Degree in a relevant subject or a scientific qualification",
+        "Full clean driving licence",
+        "Routine microbiological testing to SOPs and UKAS standards",
+        "ISO17025 lab experience valued but not essential"
+      ],
+      "about": "Routine microbiology and water testing in a UKAS-accredited lab, with sample handling and customer reports.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aawlrnf8nqln",
+      "source": "Indeed",
+      "category": "Environmental and lab",
+      "healthcare": false,
+      "gaps": [
+        "The application form asks about 2 years' commercial lab experience although the advert says it is not essential"
+      ],
+      "first_seen": "2026-12-05"
     },
     {
       "title": "Higher Scientific Officer",
@@ -625,6 +788,33 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-04"
+    },
+    {
+      "title": "Marine Licensing Officer (DAERA Marine Licensing Branch)",
+      "employer": "DAERA via JDR Recruitment",
+      "location": "Clare House, Belfast",
+      "region": "ni",
+      "salary": "£19.59 per hour",
+      "salary_gbp": 37700,
+      "contract": "Temporary, 4 January to 1 October 2027, 37 hours a week",
+      "posted": "2026-12-04",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Degree in a relevant science (ecology, environmental science, biological sciences and similar)",
+        "At least 1 year's relevant scientific experience, paid or voluntary",
+        "Full driving licence valid in Northern Ireland and suitable transport"
+      ],
+      "about": "Manage marine and aquaculture licence applications, environmental assessments and site inspections for DAERA.",
+      "how_to_apply": "Apply through the Indeed listing (JDR Recruitment)",
+      "url": "https://to.indeed.com/aa8tvv4zxc9z",
+      "source": "Indeed",
+      "category": "Civil service",
+      "healthcare": false,
+      "gaps": [
+        "One year of post-graduate scientific experience (her AFBI internship and tree nursery volunteering may count; check)"
+      ],
+      "first_seen": "2026-12-05"
     },
     {
       "title": "Clerical Officer",
@@ -2931,6 +3121,29 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-04"
+    },
+    {
+      "title": "Quality Assurance Operative",
+      "employer": "Willowbrook Foods",
+      "location": "Killinchy, Newtownards (BT23)",
+      "region": "ni",
+      "salary": "£13.75 per hour",
+      "salary_gbp": 28600,
+      "contract": "Permanent",
+      "posted": null,
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Liaise with shift supervisors and production teams to keep food quality standards on track.",
+      "how_to_apply": "Search the job title and employer on NIJobs and apply there",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Quality+Assurance+Operative+Willowbrook+Foods",
+      "source": "NIJobs alert",
+      "category": "Environmental and lab",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-05"
     }
   ]
 }
