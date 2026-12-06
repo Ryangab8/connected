@@ -3433,7 +3433,8 @@
    "how_to_apply": "Apply on the LinkedIn listing",
    "url": "https://www.linkedin.com/jobs/view/4495409902",
    "source": "LinkedIn",
-   "category": "Customer service"
+   "category": "Customer service",
+   "contract": null
   },
   {
    "salary": null,
@@ -3455,7 +3456,8 @@
    "how_to_apply": "Apply on the LinkedIn listing",
    "url": "https://www.linkedin.com/jobs/view/4497324785",
    "source": "LinkedIn",
-   "category": "Delivery and driving"
+   "category": "Delivery and driving",
+   "contract": null
   },
   {
    "salary": null,
@@ -3477,7 +3479,8 @@
    "how_to_apply": "Apply on the LinkedIn listing",
    "url": "https://www.linkedin.com/jobs/view/4495413068",
    "source": "LinkedIn",
-   "category": "Delivery and driving"
+   "category": "Delivery and driving",
+   "contract": null
   }
  ]
 }
