@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "jobs": [
     {
       "title": "Deputy Store Manager - Ballysillan",
@@ -182,6 +182,32 @@
       "url": "https://to.indeed.com/aatzhcv2zp9f",
       "source": "Indeed",
       "category": "Admin and office"
+    },
+    {
+      "salary": "From £31,750",
+      "salary_gbp": 31750,
+      "closes": null,
+      "healthcare": true,
+      "gaps": [],
+      "first_seen": "2026-12-08",
+      "title": "Operations Associate",
+      "employer": "Raylo",
+      "location": "Hybrid: Belfast (BT2), office days not stated",
+      "region": "ni",
+      "contract": "Permanent, full-time, rotating shifts 1pm to 5am including weekends (US customer hours)",
+      "posted": "2026-12-07",
+      "setting": "desk",
+      "requirements": [
+        "Strong written and verbal communication",
+        "Customer service experience preferred (1 year)",
+        "Able to work rotating shifts between 1pm and 5am UK time, including weekends",
+        "Right to work in the UK"
+      ],
+      "about": "First point of contact for US customers of a device-subscription company: answering queries, using data to spot trends and improving processes.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aan2gc4sy2cd",
+      "source": "Indeed",
+      "category": "Customer service"
     },
     {
       "title": "PeacePlus Nature Lough Neagh Ranger",
@@ -3572,29 +3598,126 @@
       "category": "Admin and office"
     },
     {
-      "salary": null,
-      "salary_gbp": null,
+      "salary": "Up to £33,000",
+      "salary_gbp": 33000,
       "closes": null,
       "healthcare": false,
       "gaps": [],
-      "first_seen": "2026-12-07",
-      "title": "Supervisor Coffee Shop",
-      "employer": "Phin Coffee",
-      "location": "Belfast",
+      "first_seen": "2026-12-08",
+      "title": "General Store Manager",
+      "employer": "Knoops",
+      "location": "Belfast city centre",
       "region": "ni",
-      "contract": "Full-time",
-      "posted": "2026-11-02",
+      "contract": "Permanent, full-time, including weekends",
+      "posted": "2026-12-07",
       "setting": "mixed",
       "requirements": [
-        "Previous supervisory experience in hospitality, retail or food service",
-        "Leadership and communication skills",
-        "Level 2 Food Hygiene preferred"
+        "Experienced store manager with very high standards",
+        "Store performance, team training and development",
+        "Weekend availability",
+        "3 years' retail shop management preferred"
       ],
-      "about": "Leads the team on shift, keeps health and safety and cleaning records, and oversees stock and deliveries in a Vietnamese coffee shop.",
+      "about": "Runs a chocolate-drink cafe store in Belfast: store performance, team training and customer loyalty.",
       "how_to_apply": "Apply through the Indeed listing",
-      "url": "https://to.indeed.com/aarp2v9nsyyy",
+      "url": "https://to.indeed.com/aal4tk6lcyvb",
       "source": "Indeed",
-      "category": "Coffee shop and hospitality"
+      "category": "Management and team leading"
+    },
+    {
+      "salary": "£24,000 a year",
+      "salary_gbp": 24000,
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-08",
+      "title": "Customer Service Advisor (E-commerce)",
+      "employer": "Kubbi",
+      "location": "Carryduff, County Down",
+      "region": "ni",
+      "contract": "Permanent, full-time, Monday to Friday 9am to 5pm",
+      "posted": "2026-12-04",
+      "setting": "desk",
+      "requirements": [
+        "Good phone manner and clear written English",
+        "Comfortable on a computer all day",
+        "No customer service experience needed; full training given"
+      ],
+      "about": "Answers phone calls and emails for an online seller of kids' electric bikes and scooters, using AI tools to look up orders.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aawp7n9z86xh",
+      "source": "Indeed",
+      "category": "Customer service"
+    },
+    {
+      "salary": "£14.50-£16.00 per hour (15 hours a week)",
+      "salary_gbp": 11310,
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-08",
+      "title": "Customer & Operations Coordinator",
+      "employer": "Trifle Solutions (Authentic Telemarketing Company)",
+      "location": "Remote (UK)",
+      "region": "remote",
+      "contract": "Permanent, part-time, 15 hours a week (5 hours on Tuesdays essential)",
+      "posted": "2026-12-07",
+      "setting": "desk",
+      "requirements": [
+        "Experience in customer service, administration, operations or business support",
+        "Confident with Microsoft Office",
+        "Reliable internet and a suitable home-working space"
+      ],
+      "about": "Supports customer campaigns, keeps spreadsheets and CRM records and prepares daily and weekly performance reports for a UK telemarketing firm.",
+      "how_to_apply": "Submit your CV and a short introduction on the Indeed listing",
+      "url": "https://to.indeed.com/aa2qxctztqd8",
+      "source": "Indeed",
+      "category": "Admin and office"
+    },
+    {
+      "salary": "£29,071 - £32,046 per annum",
+      "salary_gbp": 29071,
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-08",
+      "title": "Business Support Officer - Communities",
+      "employer": "Radius Housing",
+      "location": "Holywood, County Down",
+      "region": "ni",
+      "contract": "Permanent",
+      "posted": "2026-12-08",
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Administrative and financial support for the communities team at a housing association.",
+      "how_to_apply": "Search the job title on NIJobs and apply there",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Business+Support+Officer+Communities+Radius+Housing",
+      "source": "NIJobs alert",
+      "category": "Admin and office"
+    },
+    {
+      "salary": "£33,600 per annum",
+      "salary_gbp": 33600,
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-08",
+      "title": "Assistant Store Manager",
+      "employer": "Superdrug (Savers)",
+      "location": "Londonderry",
+      "region": "ni",
+      "contract": "Permanent",
+      "posted": "2026-12-08",
+      "setting": "mixed",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Assistant store manager role in a Londonderry Savers/Superdrug store, leading the team on the shop floor.",
+      "how_to_apply": "Search the job title on NIJobs and apply there",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Assistant+Store+Manager+Superdrug+Plc",
+      "source": "NIJobs alert",
+      "category": "Management and team leading"
     }
   ]
 }
