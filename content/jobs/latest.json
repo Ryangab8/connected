@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "jobs": [
     {
       "title": "Deputy Store Manager - Ballysillan",
@@ -235,6 +235,55 @@
       "category": "Admin and office"
     },
     {
+      "salary": "£27,000 to £29,000",
+      "salary_gbp": 27000,
+      "closes": null,
+      "healthcare": true,
+      "gaps": [],
+      "first_seen": "2026-12-10",
+      "title": "Supply Chain Coordinator",
+      "employer": "Arcus Systems (Arcus Cleaning Systems)",
+      "location": "Carryduff, County Down",
+      "region": "ni",
+      "contract": "Permanent, full-time, 4-day week (Mon to Thu, 38 hours)",
+      "posted": "2026-12-09",
+      "setting": "desk",
+      "requirements": [
+        "Confidence working with computers and learning new systems",
+        "Excellent organisational skills and attention to detail",
+        "A commitment to working health and safety",
+        "Willingness to learn and develop"
+      ],
+      "about": "Raise purchase orders, manage supplier deliveries, keep accurate stock records on an MRP system and dispatch customer orders.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aath6wsgwz7t",
+      "source": "Indeed",
+      "category": "Admin and office"
+    },
+    {
+      "salary": "£28,940 to £30,898",
+      "salary_gbp": 28940,
+      "closes": "2026-12-31",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-10",
+      "title": "Peatland Project Officer (2 posts)",
+      "employer": "RSPB (with Esmée Fairbairn Foundation and NIEA)",
+      "location": "Flexible within Northern Ireland",
+      "region": "ni",
+      "contract": "Not stated",
+      "posted": null,
+      "setting": "outdoors",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Fieldwork-based peatland surveys and work with landowners on a peatland restoration project in Northern Ireland.",
+      "how_to_apply": "Apply via the RSPB vacancies page (contact on the listing: Maria Mulholland)",
+      "url": "https://www.nienvironmentlink.org/opportunities/rspb-peatland-project-officer-x2/",
+      "source": "NI Environment Link",
+      "category": "Conservation and ecology"
+    },
+    {
       "title": "PeacePlus Nature Lough Neagh Ranger",
       "employer": "Lough Neagh Partnership",
       "location": "Ballyronan, Lough Neagh",
@@ -316,29 +365,6 @@
         "Planning a growing season (her National Trust tree nursery volunteering is related but smaller scale)"
       ],
       "first_seen": "2026-11-29"
-    },
-    {
-      "salary": "£30,935",
-      "salary_gbp": 30935,
-      "posted": null,
-      "closes": "2026-12-09",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-12-06",
-      "requirements": [
-        "Full criteria on the listing; check before applying"
-      ],
-      "region": "ni",
-      "title": "Community Spaces Coordinator",
-      "employer": "Live Here Love Here",
-      "location": "Hybrid: Belfast, 2 office days a week",
-      "contract": "Permanent (subject to funding), 4-day week",
-      "setting": "mixed",
-      "about": "Coordinates community spaces and engagement work for an environmental charity.",
-      "how_to_apply": "Apply now link on the NI Environment Link page (closes 9am, 9 December)",
-      "url": "https://www.nienvironmentlink.org/opportunities/live-here-love-here-community-spaces-coordinator/",
-      "source": "NI Environment Link",
-      "category": "Conservation and ecology"
     },
     {
       "title": "Ecologist",
@@ -950,34 +976,6 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-01"
-    },
-    {
-      "title": "Research Technologist (SAFER agroecology project)",
-      "employer": "Teagasc",
-      "location": "Ashtown, Dublin 15 or Mellows Campus, Athenry, Co. Galway",
-      "region": "ireland",
-      "salary": "€42,921 to €81,218 (Technologist Grade 1 scale)",
-      "salary_gbp": 36483,
-      "contract": "Temporary externally funded, full-time, about 19 months",
-      "posted": "2026-11-10",
-      "closes": "2026-12-09",
-      "setting": "mixed",
-      "requirements": [
-        "Level 8 degree in environmental science, agricultural or environmental economics or a related science",
-        "Research and technical expertise in quantitative and qualitative methods",
-        "Own car and ability to drive in Ireland",
-        "Report writing and data analysis"
-      ],
-      "about": "Collects, manages and analyses farm-level data and supports farmer surveys for a Europe-wide agroecology research project.",
-      "how_to_apply": "Apply through the Indeed listing / Teagasc careers",
-      "url": "https://to.indeed.com/aaqz4hfgd629",
-      "source": "Indeed",
-      "category": "Environmental and lab",
-      "healthcare": false,
-      "gaps": [
-        "Qualitative research and farmer survey experience (she has a quantitative dissertation in R; check the listing)"
-      ],
-      "first_seen": "2026-12-04"
     },
     {
       "title": "Quality Control Technician",
@@ -1595,32 +1593,6 @@
       "source": "LinkedIn alert"
     },
     {
-      "title": "Business Support Officer",
-      "employer": "Action for Children",
-      "location": "Larne",
-      "region": "ni",
-      "salary": "£24,546",
-      "salary_gbp": 24546,
-      "contract": "Permanent (subject to funding), 35 hours",
-      "posted": "2026-11-25",
-      "closes": "2026-12-09",
-      "setting": "desk",
-      "requirements": [
-        "Planning and managing your own workload",
-        "Good Word, Excel and Outlook",
-        "Attention to detail",
-        "AccessNI Enhanced with Children check"
-      ],
-      "about": "Administrative and front-of-house support for a family support hub, including records, meeting organisation and reports.",
-      "how_to_apply": "Apply online through the listing by 5pm on 9 December 2026",
-      "url": "https://to.indeed.com/aak7p6kshjjx",
-      "source": "Indeed",
-      "category": "Admin and office",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-29"
-    },
-    {
       "title": "Assistant Store Manager",
       "employer": "Malone & Smyth (Neptune Belfast)",
       "location": "Belfast",
@@ -1686,30 +1658,6 @@
       "about": "Assistant manager for a new store of a growing retailer: sales, KPIs, costs, visual merchandising and coaching.",
       "how_to_apply": "Send your up-to-date CV through the Indeed listing",
       "url": "https://to.indeed.com/aapbqrbc2bvn",
-      "source": "Indeed",
-      "category": "Management and team leading",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-29"
-    },
-    {
-      "title": "Assistant Manager",
-      "employer": "Boojum",
-      "location": "Belfast",
-      "region": "ni",
-      "salary": "£28,080-£31,200",
-      "salary_gbp": 28080,
-      "contract": "Full-time, 40 hours",
-      "posted": "2026-11-09",
-      "closes": null,
-      "setting": "mixed",
-      "requirements": [
-        "1 year leading a team in hospitality or retail",
-        "Organised and calm under pressure"
-      ],
-      "about": "Runs daily operations and a team in a busy burrito restaurant: stock, deliveries, food safety and KPIs.",
-      "how_to_apply": "Apply through the Indeed listing",
-      "url": "https://to.indeed.com/aakppbprskgd",
       "source": "Indeed",
       "category": "Management and team leading",
       "healthcare": false,
@@ -2254,6 +2202,29 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-01"
+    },
+    {
+      "salary": null,
+      "salary_gbp": null,
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-10",
+      "title": "Team Leader",
+      "employer": "Costa Coffee",
+      "location": "Lisburn (Omniplex)",
+      "region": "ni",
+      "contract": "Permanent",
+      "posted": "2026-12-09",
+      "setting": "mixed",
+      "requirements": [
+        "Listing gives no essential criteria; leadership potential and hands-on coffee shop work"
+      ],
+      "about": "Lead a Costa team at Lisburn Omniplex on a pathway to store manager, with coaching and leadership training.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aacwjnj6nwy6",
+      "source": "Indeed",
+      "category": "Management and team leading"
     },
     {
       "title": "Full Time Team Leader",
@@ -3791,6 +3762,32 @@
       "category": "Admin and office"
     },
     {
+      "salary": "£28,000",
+      "salary_gbp": 28000,
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-10",
+      "title": "Administrator",
+      "employer": "Wilson James",
+      "location": "Belfast International Airport",
+      "region": "ni",
+      "contract": "Permanent, full-time, 40 hours (08:00 to 16:00)",
+      "posted": "2026-12-09",
+      "setting": "desk",
+      "requirements": [
+        "Excellent organisational and administrative skills",
+        "Proficiency in Microsoft Office",
+        "Excellent written and verbal communication",
+        "Ability to manage competing priorities"
+      ],
+      "about": "Support recruitment, onboarding, airport pass administration and compliance records for the airport operation.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aark4hpnfs7c",
+      "source": "Indeed",
+      "category": "Admin and office"
+    },
+    {
       "salary": "£29,071 - £32,046 per annum",
       "salary_gbp": 29071,
       "closes": null,
@@ -4011,31 +4008,6 @@
       "about": "Support the supervisor to run the Belfast cash processing team: allocate work, check accuracy and escalate discrepancies.",
       "how_to_apply": "Apply through the Indeed listing",
       "url": "https://to.indeed.com/aactc8xzxbn2",
-      "source": "Indeed",
-      "category": "Management and team leading"
-    },
-    {
-      "salary": "From £14.50 per hour",
-      "salary_gbp": 30160,
-      "closes": null,
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-12-09",
-      "posted": "2026-11-09",
-      "title": "Restaurant Assistant Manager",
-      "employer": "Blend & Batch",
-      "location": "Banbridge",
-      "region": "ni",
-      "contract": "Permanent, full-time (4 shifts a week, no late evenings)",
-      "setting": "mixed",
-      "requirements": [
-        "Proven managerial experience in hospitality (cafe, restaurant or similar)",
-        "Knowledge of food safety, hygiene and quality control",
-        "Available for the shift pattern including weekends and holidays"
-      ],
-      "about": "Lead the floor team in a cafe-restaurant, keeping service, food quality and safety standards high; bonus scheme and tips.",
-      "how_to_apply": "Apply through the Indeed listing",
-      "url": "https://to.indeed.com/aaytmrxzt44w",
       "source": "Indeed",
       "category": "Management and team leading"
     }
