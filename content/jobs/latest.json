@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "jobs": [
     {
       "title": "Deputy Store Manager - Ballysillan",
@@ -314,6 +314,32 @@
       "url": "https://to.indeed.com/aath6wsgwz7t",
       "source": "Indeed",
       "category": "Admin and office"
+    },
+    {
+      "salary": "£28,500 to £32,500 a year",
+      "salary_gbp": 28500,
+      "closes": null,
+      "category": "Admin and office",
+      "healthcare": true,
+      "gaps": [],
+      "first_seen": "2026-12-13",
+      "posted": "2026-12-10",
+      "title": "Business Support Administrator",
+      "employer": "Avrio Environmental (environmental and ecological consultancy)",
+      "location": "Lisburn",
+      "region": "ni",
+      "contract": "Full-time, permanent",
+      "setting": "desk",
+      "requirements": [
+        "Microsoft Office, including Excel, Outlook and Teams",
+        "Good organisational and communication skills",
+        "Attention to detail and good numeracy",
+        "Previous environmental consultancy experience not essential; training provided"
+      ],
+      "about": "Office-based admin supporting an environmental consultancy: project set-up and records, scheduling ecological surveys, quotations and ISO paperwork.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aafgrld668yd",
+      "source": "Indeed"
     },
     {
       "salary": "£28,940 to £30,898",
@@ -979,35 +1005,6 @@
       "first_seen": "2026-12-01"
     },
     {
-      "title": "Pest Control Technician",
-      "employer": "CFM NI Ltd",
-      "location": "Mallusk, Northern Ireland",
-      "region": "ni",
-      "salary": null,
-      "salary_gbp": null,
-      "contract": "Permanent",
-      "posted": "2026-11-10",
-      "closes": null,
-      "setting": "mixed",
-      "requirements": [
-        "Full UK driving licence",
-        "Good communication and customer service skills",
-        "Understanding of health and safety in a field-based environment",
-        "Competent with mobile technology and digital reporting"
-      ],
-      "about": "Field-based pest inspection and treatment across residential, commercial and public-sector sites, with digital reports.",
-      "how_to_apply": "Apply via the Indeed listing",
-      "url": "https://to.indeed.com/aaydh4499b2m",
-      "source": "Indeed",
-      "category": "Environmental and lab",
-      "healthcare": false,
-      "gaps": [
-        "RSPH Level 2 Award in Pest Management (desirable)",
-        "PA1/PA6 pesticide certificate (desirable)"
-      ],
-      "first_seen": "2026-12-01"
-    },
-    {
       "title": "Aseptic Assistant",
       "employer": "Quantum Pharmaceutical",
       "location": "Belfast",
@@ -1148,33 +1145,6 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-26"
-    },
-    {
-      "title": "Scientific Officer, Inorganic Chemistry (DAERA Water Chemistry)",
-      "employer": "DAERA via JDR Recruitment",
-      "location": "Lisburn, County Antrim",
-      "region": "ni",
-      "salary": "£17.43 per hour",
-      "salary_gbp": null,
-      "contract": "Temporary agency assignment, 37 hours, to 29 January 2027",
-      "posted": "2026-11-10",
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "HNC, HND or higher in chemistry, biochemistry or environmental science",
-        "One year of chemical analysis experience (academic work, volunteering or employment can count)",
-        "Standard security clearance"
-      ],
-      "about": "Laboratory role preparing and analysing water samples (pH, conductivity, ammonia and more) for Water Framework Directive monitoring.",
-      "how_to_apply": "Apply with an up-to-date CV through the Indeed listing",
-      "url": "https://to.indeed.com/aayt9xb26h2j",
-      "source": "Indeed",
-      "category": "Civil service",
-      "healthcare": false,
-      "gaps": [
-        "One year of chemical analysis experience (degree lab work and her AFBI internship may count; check with the recruiter)"
-      ],
-      "first_seen": "2026-11-12"
     },
     {
       "title": "Scientific Officer, Trace Organics Analysis and Screening (DAERA Water Chemistry)",
@@ -1422,6 +1392,29 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-12"
+    },
+    {
+      "salary": null,
+      "salary_gbp": null,
+      "closes": "2027-01-03",
+      "category": "Civil service",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-13",
+      "posted": null,
+      "title": "Clerical Officer Grade III",
+      "employer": "Kilkenny and Carlow Education and Training Board (via publicjobs.ie)",
+      "location": "Carlow Institute of Further Education and Training, Co. Carlow",
+      "region": "ireland",
+      "contract": "Permanent",
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Entry clerical grade at a further education and training centre; full criteria are on the publicjobs.ie competition page.",
+      "how_to_apply": "Apply through publicjobs.ie",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11582-Clerical-Officer-Grade-III-Carlow-Institute-of-Further-Education-and-Training/en-GB",
+      "source": "publicjobs.ie"
     },
     {
       "salary": "£36,000 to £38,000 plus bonus",
@@ -1833,33 +1826,6 @@
       "category": "Management and team leading",
       "healthcare": false,
       "gaps": [],
-      "first_seen": "2026-11-29"
-    },
-    {
-      "title": "Store Manager, Dunmurry",
-      "employer": "Winemark the Winemerchant Limited",
-      "location": "Dunmurry",
-      "region": "ni",
-      "salary": "Not stated",
-      "salary_gbp": null,
-      "contract": "Full-time",
-      "posted": "2026-11-10",
-      "closes": null,
-      "setting": "mixed",
-      "requirements": [
-        "5 GCSEs including English and Maths, or 1 year of supervisory experience",
-        "Valid driving licence and access to a car",
-        "Willing to complete WSET Level 3"
-      ],
-      "about": "Runs a wine and spirits shop and its team in Dunmurry; Friday and Saturday shifts and some evenings.",
-      "how_to_apply": "Apply through the Indeed listing",
-      "url": "https://to.indeed.com/aaxdyf2vg74q",
-      "source": "Indeed",
-      "category": "Management and team leading",
-      "healthcare": false,
-      "gaps": [
-        "WSET Level 3 in wines and spirits (completed once in the job)"
-      ],
       "first_seen": "2026-11-29"
     },
     {
@@ -2856,30 +2822,6 @@
       "about": "Run a Belfast Clarks store: team, sales targets, inventory and cash handling.",
       "how_to_apply": "Apply via the Indeed listing",
       "url": "https://to.indeed.com/aaqplnnsrskj",
-      "source": "Indeed",
-      "category": "Management and team leading",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-12-01"
-    },
-    {
-      "title": "Store Manager",
-      "employer": "Starbucks - EE Group",
-      "location": "Belfast",
-      "region": "ni",
-      "salary": "£32,000-£35,000 per year",
-      "salary_gbp": 32000,
-      "contract": "Permanent",
-      "posted": "2026-11-12",
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "Previous experience leading a team in retail or hospitality",
-        "Able to work early mornings, evenings, weekends and holidays"
-      ],
-      "about": "Lead a Starbucks store team, scheduling, labour budgets and store performance.",
-      "how_to_apply": "Apply via the Indeed listing",
-      "url": "https://to.indeed.com/aar8wwyj8j4d",
       "source": "Indeed",
       "category": "Management and team leading",
       "healthcare": false,
@@ -4534,6 +4476,52 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-12"
+    },
+    {
+      "salary": null,
+      "salary_gbp": null,
+      "closes": null,
+      "category": "Management and team leading",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-13",
+      "posted": "2026-12-04",
+      "title": "Store Manager",
+      "employer": "Seed",
+      "location": "Belfast",
+      "region": "ni",
+      "contract": "Full-time",
+      "setting": "mixed",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Runs a Belfast store day to day and leads its team; check the Indeed listing for the full duties.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aat67qfxh92m",
+      "source": "Indeed"
+    },
+    {
+      "salary": null,
+      "salary_gbp": null,
+      "closes": null,
+      "category": "Management and team leading",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-13",
+      "posted": "2026-12-08",
+      "title": "Store Manager",
+      "employer": "Lindt & Sprüngli",
+      "location": "Belfast",
+      "region": "ni",
+      "contract": "Full-time",
+      "setting": "mixed",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Runs a Belfast chocolate boutique and leads its team; check the Indeed listing for the full duties.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aa2gsmftsmjb",
+      "source": "Indeed"
     }
   ]
 }
