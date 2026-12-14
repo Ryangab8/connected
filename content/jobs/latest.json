@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "jobs": [
     {
       "title": "Deputy Store Manager - Ballysillan",
@@ -1174,34 +1174,6 @@
       "first_seen": "2026-11-26"
     },
     {
-      "title": "Transparency Officer",
-      "employer": "Independent Parliamentary Standards Authority (IPSA)",
-      "location": "Remote (UK)",
-      "region": "remote",
-      "salary": "£34,100-£37,100",
-      "salary_gbp": 34100,
-      "contract": "Permanent, full-time or part-time",
-      "posted": "2026-11-20",
-      "closes": "2026-12-13",
-      "setting": "desk",
-      "requirements": [
-        "Excel data cleaning and preparation",
-        "Strong attention to accuracy and records management",
-        "Experience with data quality and information handling",
-        "Clear communication with stakeholders"
-      ],
-      "about": "Cleans, checks and publishes data on MPs' funding; works from home anywhere in the UK with occasional trips to London, and joins the Civil Service pension.",
-      "how_to_apply": "Apply online through the listing; closing date 13 December 2026",
-      "url": "https://to.indeed.com/aalfr744ylkk",
-      "source": "Indeed",
-      "category": "Civil service",
-      "healthcare": false,
-      "gaps": [
-        "Public sector or regulatory experience (desirable only)"
-      ],
-      "first_seen": "2026-11-29"
-    },
-    {
       "title": "Environmental Scientific Officer - Lisburn",
       "employer": "NIEA via JDR Recruitment",
       "location": "Hybrid: Lisburn (NIEA), office days not stated",
@@ -1755,6 +1727,29 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-29"
+    },
+    {
+      "title": "Assistant Store Manager",
+      "employer": "Henderson Group (convenience store, Belfast)",
+      "location": "Belfast",
+      "region": "ni",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Permanent, 37.5 hours",
+      "posted": "2026-12-14",
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "Check full criteria on the listing before applying"
+      ],
+      "about": "Assistant store manager role in a Belfast convenience store, with salary, benefits and bonus (details on the listing).",
+      "how_to_apply": "Apply through the NIJobs listing",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Assistant+Manager+Henderson+Group",
+      "source": "NIJobs alert",
+      "category": "Management and team leading",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-14"
     },
     {
       "title": "Store Manager",
@@ -2826,33 +2821,6 @@
       "category": "Management and team leading",
       "healthcare": false,
       "gaps": [],
-      "first_seen": "2026-12-01"
-    },
-    {
-      "title": "Retail Assistant Manager (Spar)",
-      "employer": "Manor Retail Group",
-      "location": "Loughbrickland, Northern Ireland",
-      "region": "ni",
-      "salary": "£31,000 per year",
-      "salary_gbp": 31000,
-      "contract": "Full-time, permanent",
-      "posted": "2026-11-13",
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "Previous retail experience at management level",
-        "Knowledge of retail systems and procedures",
-        "Track record against sales and cost targets"
-      ],
-      "about": "Assistant manager at SPAR Loughbrickland: stock ordering and records, staff training and food hygiene compliance.",
-      "how_to_apply": "Apply via the Indeed listing",
-      "url": "https://to.indeed.com/aajp264mcn2q",
-      "source": "Indeed",
-      "category": "Management and team leading",
-      "healthcare": false,
-      "gaps": [
-        "Intermediate Food Hygiene Certificate (desirable)"
-      ],
       "first_seen": "2026-12-01"
     },
     {
@@ -4094,6 +4062,29 @@
       "url": "https://to.indeed.com/aav7txfhxhph",
       "source": "Indeed",
       "category": "Admin and office"
+    },
+    {
+      "title": "Stores Administrator (maternity cover)",
+      "employer": "Terex (GB) Limited",
+      "location": "Campsie, Londonderry",
+      "region": "ni",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Temporary (maternity cover)",
+      "posted": "2026-12-14",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Stores and stock administration at a manufacturing site near Derry; temporary maternity cover.",
+      "how_to_apply": "Apply through the NIJobs listing",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Stores+Administrator+Terex",
+      "source": "NIJobs alert",
+      "category": "Admin and office",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-14"
     },
     {
       "title": "Administration Officer",
