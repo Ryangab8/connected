@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "jobs": [
     {
       "title": "Deputy Store Manager - Ballysillan",
@@ -418,34 +418,6 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-30"
-    },
-    {
-      "title": "Senior Project Officer (2 posts), I Can Grow Belfast",
-      "employer": "The Conservation Volunteers (TCV)",
-      "location": "Belfast",
-      "region": "ni",
-      "salary": "£25,477",
-      "salary_gbp": 25477,
-      "contract": "Permanent, 35 hours a week",
-      "posted": null,
-      "closes": "2026-12-14",
-      "setting": "mixed",
-      "requirements": [
-        "Practical horticultural knowledge and experience planning a growing season",
-        "Organising volunteers and corporate groups and managing resources",
-        "Digital skills for creating content for a vegetable-growing app",
-        "Full UK driving licence held for 1 year"
-      ],
-      "about": "Community food-growing project in Belfast mixing practical growing work, volunteer groups and digital content; AccessNI check needed.",
-      "how_to_apply": "Email the TCV application form to recruitment@tcv.org.uk by 4pm on 14 December 2026",
-      "url": "https://www2.tcv.org.uk/cgi-bin/jobs/job_vacancy?id=2162",
-      "source": "NI Environment Link",
-      "category": "Conservation and ecology",
-      "healthcare": false,
-      "gaps": [
-        "Planning a growing season (her National Trust tree nursery volunteering is related but smaller scale)"
-      ],
-      "first_seen": "2026-11-29"
     },
     {
       "title": "Ecologist",
@@ -1005,6 +977,29 @@
       "first_seen": "2026-12-01"
     },
     {
+      "title": "Science Technician",
+      "employer": "Reed (recruiter)",
+      "location": "Belfast (BT8)",
+      "region": "ni",
+      "salary": "£13.26 per hour",
+      "salary_gbp": 27581,
+      "contract": "Temporary",
+      "posted": "2026-12-15",
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Temporary science technician post in Belfast, from the NIJobs alert (title, employer, pay and contract only).",
+      "how_to_apply": "Apply through the NIJobs listing",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Science+Technician+Reed",
+      "source": "NIJobs alert email",
+      "category": "Environmental and lab",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-15"
+    },
+    {
       "title": "Aseptic Assistant",
       "employer": "Quantum Pharmaceutical",
       "location": "Belfast",
@@ -1411,31 +1406,6 @@
       "how_to_apply": "Apply button on the LinkedIn listing (ref BH38128)",
       "url": "https://www.linkedin.com/jobs/view/4497315378",
       "source": "LinkedIn",
-      "category": "Management and team leading"
-    },
-    {
-      "salary": "£30,085",
-      "salary_gbp": 30085,
-      "posted": null,
-      "closes": "2026-12-14",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-12-06",
-      "requirements": [
-        "Programme management and team leadership experience",
-        "Full UK driving licence held for 1 year",
-        "UK right to work; AccessNI check"
-      ],
-      "region": "ni",
-      "title": "Team Leader (I Can Grow Belfast)",
-      "employer": "The Conservation Volunteers",
-      "location": "Belfast (Belfast and Lisburn)",
-      "contract": "Permanent, 35 hours",
-      "setting": "mixed",
-      "about": "Leads a five-year community food-growing project and line-manages two project officers.",
-      "how_to_apply": "TCV application form, sent to recruitment@tcv.org.uk",
-      "url": "https://www2.tcv.org.uk/cgi-bin/jobs/job_vacancy?id=2161",
-      "source": "NI Environment Link / TCV",
       "category": "Management and team leading"
     },
     {
