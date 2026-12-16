@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "jobs": [
     {
       "title": "Deputy Store Manager - Ballysillan",
@@ -78,6 +78,31 @@
       "healthcare": true,
       "gaps": [],
       "first_seen": "2026-12-05"
+    },
+    {
+      "title": "Peatland Restoration Traineeship (6 posts)",
+      "employer": "Ulster Wildlife",
+      "location": "Belfast base, sites across Northern Ireland",
+      "region": "ni",
+      "salary": "£13.21 an hour from April 2027",
+      "salary_gbp": 24042,
+      "contract": "Fixed-term, 10 months, full-time (35h), 12 April 2027 to 11 February 2028",
+      "posted": null,
+      "closes": "2027-01-18",
+      "setting": "outdoors",
+      "requirements": [
+        "Interest in conservation careers, especially peatland",
+        "Willing to learn and work in a team",
+        "Able to work hands-on outdoors in all seasons on uneven terrain"
+      ],
+      "about": "Paid training in peatland restoration with ecological monitoring and environmental data collection, funded through DAERA and NIEA.",
+      "how_to_apply": "Download the recruitment pack and application form from the Ulster Wildlife page; contact recruit@ulsterwildlife.org to confirm where to send it",
+      "url": "https://www.ulsterwildlife.org/jobs/peatland-restoration-traineeship",
+      "source": "Ulster Wildlife website / NI Environment Link",
+      "category": "Conservation and ecology",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
     },
     {
       "title": "Seasonal Ecologist (Survey Assistant)",
@@ -619,53 +644,29 @@
       "category": "Conservation and ecology"
     },
     {
-      "title": "Water Management & Leakage Detection Trainee",
-      "employer": "E McMullan Ltd",
-      "location": "Holywood, Co. Down",
-      "region": "ni",
-      "salary": "From £26,100 a year",
-      "salary_gbp": 26100,
-      "contract": "Permanent, full-time (40 hours)",
-      "posted": "2026-11-14",
-      "closes": null,
-      "setting": "outdoors",
-      "requirements": [
-        "Secondary level education (maths, science, IT or geography preferred)",
-        "Full valid driving licence and own transport",
-        "Good numeracy and spreadsheet skills",
-        "Able to work in confined spaces; Access NI certificate"
-      ],
-      "about": "Outdoor trainee role assisting with leakage detection, pressure management and GIS data collection on water networks, with a 12-month structured training programme.",
-      "how_to_apply": "Apply through the Indeed listing",
-      "url": "https://to.indeed.com/aaw9jfwdfqg6",
-      "source": "Indeed",
-      "category": "Environmental and lab",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-15"
-    },
-    {
-      "title": "Quality Sampling and Testing Technician",
-      "employer": "Devenish Nutrition Ltd",
-      "location": "Belfast",
-      "region": "ni",
-      "salary": null,
-      "salary_gbp": null,
-      "contract": "Permanent",
+      "title": "Project Officer (part-time)",
+      "employer": "Royal Scottish Forestry Society",
+      "location": "Remote (UK)",
+      "region": "remote",
+      "salary": "£35,000 a year pro rata (£21,000)",
+      "salary_gbp": 21000,
+      "contract": "Permanent, part-time (21h a week)",
       "posted": null,
-      "closes": null,
+      "closes": "2027-01-31",
       "setting": "mixed",
       "requirements": [
-        "Full criteria on the listing; check before applying"
+        "Organisation and communication skills",
+        "Experience managing multiple projects",
+        "Able to work independently in a remote team; own car for about 2 days a month at Cashel Forest, Loch Lomond"
       ],
-      "about": "Technician role collecting and preparing samples for analysis.",
-      "how_to_apply": "Search NIJobs for \"Quality Sampling and Testing Technician\" (Devenish Nutrition Ltd) and apply on the listing",
-      "url": "https://www.nijobs.com/#quality-sampling-testing-technician-devenish",
-      "source": "NIJobs alert",
-      "category": "Environmental and lab",
+      "about": "Supports events, membership, schools and volunteering and the running of a 1,250 ha forest estate; home working with about two site days a month in Scotland. Check the employer accepts NI-based staff.",
+      "how_to_apply": "Use the apply link on the environmentjob.co.uk listing",
+      "url": "https://environmentjob.co.uk/jobs/112602-project-officer",
+      "source": "environmentjob.co.uk",
+      "category": "Conservation and ecology",
       "healthcare": false,
       "gaps": [],
-      "first_seen": "2026-11-03"
+      "first_seen": "2026-12-16"
     },
     {
       "title": "Laboratory Technician (Microbiology)",
@@ -694,167 +695,6 @@
         "The application form asks about 2 years' commercial lab experience although the advert says it is not essential"
       ],
       "first_seen": "2026-12-05"
-    },
-    {
-      "title": "Higher Scientific Officer",
-      "employer": "Agri-Food and Biosciences Institute (AFBI)",
-      "location": "Belfast",
-      "region": "ni",
-      "salary": "£37,694 - £38,990 per annum",
-      "salary_gbp": 37694,
-      "contract": "Permanent",
-      "posted": null,
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "Full criteria on the listing; check before applying"
-      ],
-      "about": "Scientific officer post at AFBI, where she did her lab internship.",
-      "how_to_apply": "Search NIJobs for \"Higher Scientific Officer\" (Agri-Food and Biosciences Institute (AFBI)) and apply on the listing",
-      "url": "https://www.nijobs.com/#higher-scientific-officer-afbi",
-      "source": "NIJobs alert",
-      "category": "Environmental and lab",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-03"
-    },
-    {
-      "title": "Waste Water Scientific Officer",
-      "employer": "MCS Group",
-      "location": "Belfast",
-      "region": "ni",
-      "salary": "£15.32 - £16.32 per hour",
-      "salary_gbp": null,
-      "contract": "Temporary",
-      "posted": null,
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "Full criteria on the listing; check before applying"
-      ],
-      "about": "Scientific officer post in wastewater, advertised by recruiter MCS Group.",
-      "how_to_apply": "Search NIJobs for \"Waste Water Scientific Officer\" (MCS Group) and apply on the listing",
-      "url": "https://www.nijobs.com/#waste-water-scientific-officer-mcs-group",
-      "source": "NIJobs alert",
-      "category": "Environmental and lab",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-03"
-    },
-    {
-      "title": "Sample/Laboratory Administrator",
-      "employer": "Beyond HR",
-      "location": "Doagh, Ballyclare",
-      "region": "ni",
-      "salary": "£25,000 - £27,000 per annum",
-      "salary_gbp": 25000,
-      "contract": "Permanent, Monday to Friday",
-      "posted": null,
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "Full criteria on the listing; check before applying"
-      ],
-      "about": "Sample and laboratory administration post, advertised by recruiter Beyond HR.",
-      "how_to_apply": "Search NIJobs for \"Sample/Laboratory Administrator\" (Beyond HR) and apply on the listing",
-      "url": "https://www.nijobs.com/#sample-laboratory-administrator-beyond-hr",
-      "source": "NIJobs alert",
-      "category": "Environmental and lab",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-04"
-    },
-    {
-      "title": "Clinical Lab Analyst",
-      "employer": "Randox Laboratories",
-      "location": "Antrim, County Antrim",
-      "region": "ni",
-      "salary": null,
-      "salary_gbp": null,
-      "contract": "Permanent",
-      "posted": null,
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "Full criteria on the listing; check before applying"
-      ],
-      "about": "Laboratory analyst role in the Randox clinical laboratories at Antrim (job ref 26N/LANS).",
-      "how_to_apply": "Search NIJobs for \"Clinical Lab Analyst\" (Randox Laboratories, job ref 26N/LANS) and apply on the listing",
-      "url": "https://www.nijobs.com/#clinical-lab-analyst-randox",
-      "source": "NIJobs alert",
-      "category": "Environmental and lab",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-11"
-    },
-    {
-      "title": "Biomedical Lab Assistant",
-      "employer": "MCS Group",
-      "location": "Enniskillen, County Fermanagh",
-      "region": "ni",
-      "salary": "£24,937 per annum",
-      "salary_gbp": 24937,
-      "contract": "Temporary",
-      "posted": null,
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "Full criteria on the listing; check before applying"
-      ],
-      "about": "Healthcare lab assistant role, advertised as a way to begin a lab career.",
-      "how_to_apply": "Search NIJobs for \"Biomedical Lab Assistant\" (MCS Group) and apply on the listing",
-      "url": "https://www.nijobs.com/#biomedical-lab-assistant-mcs-group",
-      "source": "NIJobs alert",
-      "category": "Environmental and lab",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-03"
-    },
-    {
-      "title": "Milk Intake Laboratory Technician",
-      "employer": "Dale Farm Ltd",
-      "location": "Cookstown, County Tyrone",
-      "region": "ni",
-      "salary": null,
-      "salary_gbp": null,
-      "contract": "Permanent",
-      "posted": null,
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "Full criteria on the listing; check before applying"
-      ],
-      "about": "Laboratory technician role on milk intake at Dale Farm.",
-      "how_to_apply": "Search NIJobs for \"Milk Intake Laboratory Technician\" (Dale Farm Ltd) and apply on the listing",
-      "url": "https://www.nijobs.com/#milk-intake-laboratory-technician-dale-farm",
-      "source": "NIJobs alert",
-      "category": "Environmental and lab",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-03"
-    },
-    {
-      "title": "Science Placement",
-      "employer": "Randox Laboratories",
-      "location": "Crumlin, County Antrim",
-      "region": "ni",
-      "salary": null,
-      "salary_gbp": null,
-      "contract": "Temporary",
-      "posted": null,
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "Full criteria on the listing; check before applying"
-      ],
-      "about": "Temporary science placement in the Randox laboratories at Crumlin.",
-      "how_to_apply": "Search NIJobs for \"Science Placement\" (Randox Laboratories, job ref 27N/PLCS) and apply on the listing",
-      "url": "https://www.nijobs.com/#science-placement-randox",
-      "source": "NIJobs alert",
-      "category": "Environmental and lab",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-10"
     },
     {
       "salary": "£15.35-£17.95 per hour",
@@ -1117,6 +957,29 @@
       "first_seen": "2026-12-12"
     },
     {
+      "title": "QA Technician",
+      "employer": "Millicent Pharma NI",
+      "location": "Larne",
+      "region": "ni",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Permanent",
+      "posted": "2026-12-14",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "QA Technician role at Millicent Pharma NI in Larne, found in a job alert email.",
+      "how_to_apply": "Apply through the listing link; check the closing date and criteria on the listing.",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=QA+Technician+Millicent+Pharma+NI",
+      "source": "NIJobs alert email",
+      "category": "Environmental and lab",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
+    },
+    {
       "title": "Fisheries Officer (DAERA Inland Fisheries Inspectorate)",
       "employer": "DAERA via JDR Recruitment",
       "location": "Clare House, Belfast",
@@ -1338,29 +1201,6 @@
       "category": "Civil service"
     },
     {
-      "title": "Clerical Officer Grade III (Balbriggan Community Special School)",
-      "employer": "Dublin and Dun Laoghaire ETB (via publicjobs.ie)",
-      "location": "Dublin",
-      "region": "ireland",
-      "salary": "See employer site",
-      "salary_gbp": null,
-      "contract": "Permanent",
-      "posted": null,
-      "closes": "2026-12-15",
-      "setting": "desk",
-      "requirements": [
-        "Full criteria on the listing; check before applying"
-      ],
-      "about": "Entry clerical grade in an Irish education and training board school.",
-      "how_to_apply": "Apply via publicjobs.ie",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-4ab60a848d70/candidate/so/pm/1/pl/3/opp/11288-Clerical-Officer-Grade-III-Balbriggan-Community-Special-School/en-GB",
-      "source": "publicjobs.ie",
-      "category": "Civil service",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-12-12"
-    },
-    {
       "salary": null,
       "salary_gbp": null,
       "closes": "2027-01-03",
@@ -1382,6 +1222,75 @@
       "how_to_apply": "Apply through publicjobs.ie",
       "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11582-Clerical-Officer-Grade-III-Carlow-Institute-of-Further-Education-and-Training/en-GB",
       "source": "publicjobs.ie"
+    },
+    {
+      "title": "Clerical Officer",
+      "employer": "Financial Services and Pensions Ombudsman (via publicjobs.ie)",
+      "location": "Dublin",
+      "region": "ireland",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Permanent",
+      "posted": "2026-12-15",
+      "closes": "2027-01-11",
+      "setting": "desk",
+      "requirements": [
+        "Full criteria at fspo.ie/Careers.asp; check eligibility before applying"
+      ],
+      "about": "Entry-grade administrative post in an Irish statutory body.",
+      "how_to_apply": "Apply through publicjobs.ie",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11755-Clerical-Officer/en-GB",
+      "source": "publicjobs.ie",
+      "category": "Civil service",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Executive Officer",
+      "employer": "Financial Services and Pensions Ombudsman (via publicjobs.ie)",
+      "location": "Dublin",
+      "region": "ireland",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Permanent",
+      "posted": "2026-12-15",
+      "closes": "2027-01-11",
+      "setting": "desk",
+      "requirements": [
+        "Full criteria at fspo.ie/Careers.asp; check eligibility before applying"
+      ],
+      "about": "Executive-grade administrative post in an Irish statutory body.",
+      "how_to_apply": "Apply through publicjobs.ie",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11757-Executive-Officer/en-GB",
+      "source": "publicjobs.ie",
+      "category": "Civil service",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Clerical Officer Grade III (Services to Business)",
+      "employer": "Waterford and Wexford Education and Training Board (via publicjobs.ie)",
+      "location": "Waterford City",
+      "region": "ireland",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Permanent",
+      "posted": "2026-12-15",
+      "closes": "2026-12-30",
+      "setting": "desk",
+      "requirements": [
+        "Full criteria at careers.wwetb.ie (job 612); check eligibility before applying"
+      ],
+      "about": "Entry-grade clerical post in an Irish education and training board.",
+      "how_to_apply": "Apply through publicjobs.ie",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11741-Clerical-Officer-Grade-III-Services-to-Business/en-GB",
+      "source": "publicjobs.ie",
+      "category": "Civil service",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
     },
     {
       "salary": "£36,000 to £38,000 plus bonus",
@@ -1453,6 +1362,31 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-12"
+    },
+    {
+      "title": "Project Coordinator (6 month fixed term)",
+      "employer": "Hft",
+      "location": "Remote (UK)",
+      "region": "remote",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Fixed-term, 6 months, full-time",
+      "posted": "2026-12-15",
+      "closes": "2027-01-03",
+      "setting": "desk",
+      "requirements": [
+        "Experience of supporting or coordinating projects or improvement work",
+        "Organisation, time management and communication skills",
+        "Confident with digital systems and simple project trackers"
+      ],
+      "about": "Supports improvement projects in the quality, safety and practice team of a learning disability charity. Check the employer accepts NI-based staff.",
+      "how_to_apply": "Apply through the Hft listing on Indeed",
+      "url": "https://to.indeed.com/aa7rsrs7dg2p",
+      "source": "Indeed",
+      "category": "Charity and fundraising",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
     },
     {
       "salary_gbp": null,
@@ -2969,31 +2903,6 @@
       "first_seen": "2026-12-04"
     },
     {
-      "title": "Shop Manager",
-      "employer": "Knotts Bakery / Corries Meats Ltd",
-      "location": "Craigavon",
-      "region": "ni",
-      "salary": "From £30,000 per year",
-      "salary_gbp": 30000,
-      "contract": "Permanent, full-time, Monday to Saturday",
-      "posted": "2026-11-14",
-      "closes": null,
-      "setting": "mixed",
-      "requirements": [
-        "2 years of managerial experience",
-        "Experience in hospitality, cafe or food retail",
-        "Leading a team in a fast-paced service environment"
-      ],
-      "about": "Runs a Knotts Bakery shop day to day: rotas, stock and ordering, cash, food safety and customer service.",
-      "how_to_apply": "Apply through the Indeed listing",
-      "url": "https://to.indeed.com/aa487489qz8d",
-      "source": "Indeed",
-      "category": "Management and team leading",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-12-04"
-    },
-    {
       "title": "Team Leader",
       "employer": "ASDA",
       "location": "Unit 7-8, Belfast (BT15)",
@@ -4103,6 +4012,175 @@
       "first_seen": "2026-12-12"
     },
     {
+      "title": "Animal Welfare Administrator (Administrative Assistant)",
+      "employer": "Lisburn & Castlereagh City Council (via Lynn Recruitment)",
+      "location": "Lagan Valley Island, Lisburn",
+      "region": "ni",
+      "salary": "£15.82 an hour",
+      "salary_gbp": 30438,
+      "contract": "Temporary, full-time (37h)",
+      "posted": "2026-12-15",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "5 GCSEs at A-C (or NVQ 2) plus 3 years' relevant work experience, or 5 years' experience",
+        "Working experience of Microsoft Office",
+        "Experience dealing with the public and cash handling"
+      ],
+      "about": "Administers the NI animal welfare complaints system, records and performance data for the council's Environmental Health team.",
+      "how_to_apply": "Apply through the Indeed listing or email hello@lynnrecruitment.co.uk",
+      "url": "https://to.indeed.com/aaqwkhv4tjrx",
+      "source": "Indeed",
+      "category": "Admin and office",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Administrator - NI Water Division",
+      "employer": "Morrow Group (Morrow Contracts)",
+      "location": "Belfast area (office based)",
+      "region": "ni",
+      "salary": "Not disclosed",
+      "salary_gbp": null,
+      "contract": "Permanent, full-time (Mon-Fri 8-5)",
+      "posted": "2026-12-14",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Microsoft Office (Excel, Outlook, Word)",
+        "Attention to detail and own initiative",
+        "Full driving licence and own transport"
+      ],
+      "about": "Office administration for a utilities contractor working on NI Water jobs; mapping systems training is provided.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aadc9jy8hc6c",
+      "source": "Indeed",
+      "category": "Admin and office",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Admin Officer",
+      "employer": "Kennedy Recruitment (public sector client)",
+      "location": "Bangor",
+      "region": "ni",
+      "salary": "£13.69 an hour",
+      "salary_gbp": 26338,
+      "contract": "Temporary, full-time (37h)",
+      "posted": "2026-12-15",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "5 GCSEs at A-C including English and Maths",
+        "Working knowledge of Microsoft Office",
+        "Experience of entering and maintaining data and records"
+      ],
+      "about": "Administrative and governance support, including records, GDPR processes and reports.",
+      "how_to_apply": "Apply through the Indeed listing or call Kennedy Recruitment on 028 9033 0555",
+      "url": "https://to.indeed.com/aamklrcqszsj",
+      "source": "Indeed",
+      "category": "Admin and office",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "General Administrator",
+      "employer": "Norwest Plant Ltd (Sleator Plant)",
+      "location": "Newtownabbey",
+      "region": "ni",
+      "salary": "£30,000-£35,000 a year",
+      "salary_gbp": 30000,
+      "contract": "Permanent",
+      "posted": "2026-12-15",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Previous administrative experience",
+        "Strong Excel and IT skills",
+        "Good communication and organisation"
+      ],
+      "about": "Sales and service administration, stock records, invoicing and customer calls at a plant machinery dealer.",
+      "how_to_apply": "Email your CV to Jonathan.Campbell@ballyvesey.com",
+      "url": "https://to.indeed.com/aacz2h946dpp",
+      "source": "Indeed",
+      "category": "Admin and office",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Band 3 Administrative Support - Direct Assessment Unit",
+      "employer": "Belfast Health and Social Care Trust",
+      "location": "Belfast",
+      "region": "ni",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": null,
+      "posted": "2026-12-13",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Band 3 Administrative Support - Direct Assessment Unit role at Belfast Health and Social Care Trust in Belfast, found in a job alert email.",
+      "how_to_apply": "Apply through the listing link; check the closing date and criteria on the listing.",
+      "url": "https://uk.indeed.com/jobs?q=Band+3+Administrative+Support+-+Direct+Assessment+Unit+Belfast+Health+and+Social+Care+Trust&l=Belfast",
+      "source": "LinkedIn job alert email",
+      "category": "Admin and office",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Admin Officer (PIP)",
+      "employer": "Blue Arrow",
+      "location": "Strathfoyle, Londonderry",
+      "region": "ni",
+      "salary": "£13.75 an hour",
+      "salary_gbp": 26455,
+      "contract": "Temporary",
+      "posted": "2026-12-16",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Admin Officer (PIP) role at Blue Arrow in Strathfoyle, Londonderry, found in a job alert email.",
+      "how_to_apply": "Apply through the listing link; check the closing date and criteria on the listing.",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Admin+Officer+%28PIP%29+Blue+Arrow",
+      "source": "NIJobs alert email",
+      "category": "Admin and office",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Agri-Finance Administrator (12-month maternity cover)",
+      "employer": "Pilgrim's Europe",
+      "location": "Craigavon",
+      "region": "ni",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Fixed-term",
+      "posted": "2026-12-14",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Agri-Finance Administrator (12-month maternity cover) role at Pilgrim's Europe in Craigavon, found in a job alert email.",
+      "how_to_apply": "Apply through the listing link; check the closing date and criteria on the listing.",
+      "url": "https://uk.indeed.com/jobs?q=Agri-Finance+Administrator+%2812-month+maternity+cover%29+Pilgrim%27s+Europe&l=Craigavon",
+      "source": "LinkedIn job alert email",
+      "category": "Admin and office",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
+    },
+    {
       "salary": "£33,600 per annum",
       "salary_gbp": 33600,
       "closes": null,
@@ -4483,6 +4561,144 @@
       "how_to_apply": "Apply through the Indeed listing",
       "url": "https://to.indeed.com/aa2gsmftsmjb",
       "source": "Indeed"
+    },
+    {
+      "title": "Store Manager - Oldpark Road",
+      "employer": "Wineflair",
+      "location": "Belfast",
+      "region": "ni",
+      "salary": "£14.75 an hour",
+      "salary_gbp": null,
+      "contract": "Permanent",
+      "posted": "2026-12-16",
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Store Manager - Oldpark Road role at Wineflair in Belfast, found in a job alert email.",
+      "how_to_apply": "Apply through the listing link; check the closing date and criteria on the listing.",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Store+Manager+-+Oldpark+Road+Wineflair",
+      "source": "NIJobs alert email",
+      "category": "Management and team leading",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Assistant Manager - Oldpark Road",
+      "employer": "Wineflair",
+      "location": "Belfast",
+      "region": "ni",
+      "salary": "£13.73 an hour",
+      "salary_gbp": null,
+      "contract": "Permanent",
+      "posted": "2026-12-16",
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Assistant Manager - Oldpark Road role at Wineflair in Belfast, found in a job alert email.",
+      "how_to_apply": "Apply through the listing link; check the closing date and criteria on the listing.",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Assistant+Manager+-+Oldpark+Road+Wineflair",
+      "source": "NIJobs alert email",
+      "category": "Management and team leading",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Shift Leader - Chichester Street",
+      "employer": "Tesco",
+      "location": "Belfast",
+      "region": "ni",
+      "salary": "From £15.59 an hour",
+      "salary_gbp": null,
+      "contract": null,
+      "posted": "2026-12-15",
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Shift Leader - Chichester Street role at Tesco in Belfast, found in a job alert email.",
+      "how_to_apply": "Apply through the listing link; check the closing date and criteria on the listing.",
+      "url": "https://uk.indeed.com/jobs?q=Shift+Leader+-+Chichester+Street+Tesco&l=Belfast",
+      "source": "Indeed job alert email",
+      "category": "Management and team leading",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Store Manager (Newtownabbey, Abbey Centre)",
+      "employer": "Pandora",
+      "location": "Newtownabbey",
+      "region": "ni",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Full-time",
+      "posted": "2026-12-13",
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Store Manager (Newtownabbey, Abbey Centre) role at Pandora in Newtownabbey, found in a job alert email.",
+      "how_to_apply": "Apply through the listing link; check the closing date and criteria on the listing.",
+      "url": "https://uk.indeed.com/jobs?q=Store+Manager+%28Newtownabbey%2C+Abbey+Centre%29+Pandora&l=Newtownabbey",
+      "source": "LinkedIn job alert email",
+      "category": "Management and team leading",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Deputy Manager",
+      "employer": "Jollyes Pets",
+      "location": "Bangor",
+      "region": "ni",
+      "salary": "£28,500-£30,000 a year",
+      "salary_gbp": 28500,
+      "contract": null,
+      "posted": "2026-12-13",
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Deputy manager at a pet supplies shop: coaches the team and builds sales.",
+      "how_to_apply": "Apply through the listing link; check the closing date and criteria on the listing.",
+      "url": "https://uk.indeed.com/jobs?q=Deputy+Manager+Jollyes+Pets&l=Bangor",
+      "source": "Indeed job alert email",
+      "category": "Management and team leading",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Assistant Store Manager",
+      "employer": "Cordners",
+      "location": "Ballymoney",
+      "region": "ni",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "37.5 hours, Mon-Sat",
+      "posted": "2026-12-07",
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Assistant Store Manager role at Cordners in Ballymoney, found in a job alert email.",
+      "how_to_apply": "Apply through the listing link; check the closing date and criteria on the listing.",
+      "url": "https://uk.indeed.com/jobs?q=Assistant+Store+Manager+Cordners&l=Ballymoney",
+      "source": "Indeed job alert email",
+      "category": "Management and team leading",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-16"
     }
   ]
 }
