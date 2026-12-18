@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "jobs": [
     {
       "title": "Deputy Store Manager - Ballysillan",
@@ -365,6 +365,33 @@
         "Farming background (check the attached role profile)"
       ],
       "first_seen": "2026-12-12"
+    },
+    {
+      "title": "Team Leader, I Can Grow Belfast",
+      "employer": "The Conservation Volunteers (TCV)",
+      "location": "Belfast",
+      "region": "ni",
+      "salary": "£30,085",
+      "salary_gbp": 30085,
+      "contract": "Not stated",
+      "posted": null,
+      "closes": "2027-01-11",
+      "setting": "mixed",
+      "requirements": [
+        "Programme management and hands-on team leadership",
+        "Budget and site management",
+        "Line-manages 2 project officers and a seasonal worker"
+      ],
+      "about": "Leads a five-year community food-growing project in Belfast.",
+      "how_to_apply": "Apply online via the TCV vacancy page linked from the listing, or recruitment@tcv.org.uk.",
+      "url": "https://www.nienvironmentlink.org/opportunities/the-conservation-volunteers-team-leader/",
+      "source": "NI Environment Link",
+      "category": "Conservation and ecology",
+      "healthcare": false,
+      "gaps": [
+        "Community food-growing experience (check the full person specification)"
+      ],
+      "first_seen": "2026-12-18"
     },
     {
       "salary": "£28,940 to £30,898",
@@ -957,6 +984,31 @@
       "first_seen": "2026-12-12"
     },
     {
+      "title": "Cleanroom Microbiologist",
+      "employer": "Norbrook",
+      "location": "Newry, Co. Down",
+      "region": "ni",
+      "salary": "Not disclosed",
+      "salary_gbp": null,
+      "contract": "Permanent, full-time, rotating shifts incl. nights and weekends",
+      "posted": "2026-12-12",
+      "closes": "2027-01-04",
+      "setting": "mixed",
+      "requirements": [
+        "GCSE English and Maths grade C or above",
+        "Able to work rotating shifts including nights and weekends",
+        "Full UK driving licence"
+      ],
+      "about": "Samples pharmaceutical cleanrooms and records results in a quality database; full training given.",
+      "how_to_apply": "Send CV with the Apply Now button on the NIJobs listing.",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Cleanroom+Microbiologist+Norbrook",
+      "source": "NIJobs alert email",
+      "category": "Environmental and lab",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-18"
+    },
+    {
       "title": "QA Technician",
       "employer": "Millicent Pharma NI",
       "location": "Larne",
@@ -1134,6 +1186,52 @@
       "first_seen": "2026-12-04"
     },
     {
+      "title": "Executive Officer, Licensing",
+      "employer": "Gambling Regulatory Authority of Ireland (via publicjobs.ie)",
+      "location": "Dublin",
+      "region": "ireland",
+      "salary": "Standard Scale",
+      "salary_gbp": null,
+      "contract": "Permanent",
+      "posted": "2026-12-17",
+      "closes": "2027-01-25",
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Licensing work at Ireland's gambling regulator.",
+      "how_to_apply": "Apply through publicjobs.ie.",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11830-Executive-Officer-Licensing-Executive-Officer-Standard-Scale/en-GB",
+      "source": "publicjobs.ie",
+      "category": "Civil service",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "title": "Assistant Staff Officer",
+      "employer": "Louth County Council (via publicjobs.ie)",
+      "location": "Louth",
+      "region": "ireland",
+      "salary": "Not stated",
+      "salary_gbp": null,
+      "contract": "Permanent",
+      "posted": "2026-12-07",
+      "closes": "2026-12-22",
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Clerical and administrative grade post in local government.",
+      "how_to_apply": "Apply through publicjobs.ie.",
+      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-402dee47cfdb/candidate/so/pm/1/pl/3/opp/11422-Assistant-Staff-Officer/en-GB",
+      "source": "publicjobs.ie",
+      "category": "Civil service",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-18"
+    },
+    {
       "salary": null,
       "salary_gbp": null,
       "closes": "2026-12-23",
@@ -1270,6 +1368,30 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Customer Experience Advisor (Retail Banking)",
+      "employer": "Santander",
+      "location": "Belfast (RA branch)",
+      "region": "ni",
+      "salary": "£25,000",
+      "salary_gbp": 25000,
+      "contract": "Full-time, 35 hrs, Mon-Sat rota",
+      "posted": "2026-12-11",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Proven customer service, face to face or by phone",
+        "Communicates clearly to understand customer needs"
+      ],
+      "about": "First point of contact for customers in a Belfast bank branch and contact centre.",
+      "how_to_apply": "Apply through the Indeed listing.",
+      "url": "https://to.indeed.com/aagj2yrrfx6b",
+      "source": "Indeed",
+      "category": "Customer service",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-18"
     },
     {
       "salary": "£36,000 to £38,000 plus bonus",
@@ -1460,6 +1582,185 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-29"
+    },
+    {
+      "title": "Symology Administrator (Street Works)",
+      "employer": "VanRath Search & Selection (for a utilities contractor)",
+      "location": "Belfast",
+      "region": "ni",
+      "salary": "Not stated",
+      "salary_gbp": null,
+      "contract": "Permanent, full-time",
+      "posted": "2026-12-15",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "GCSE English and Maths grade C or above",
+        "1 year's administration experience in a busy office",
+        "Proficient in Microsoft Office incl. Excel"
+      ],
+      "about": "Prepares and issues street works notices for utility works; full training given.",
+      "how_to_apply": "Apply through the Indeed listing.",
+      "url": "https://to.indeed.com/aavglzrn4229",
+      "source": "Indeed",
+      "category": "Admin and office",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "title": "Mobile Operations Coordinator",
+      "employer": "Radius",
+      "location": "Belfast",
+      "region": "ni",
+      "salary": "£27,000 - £29,000",
+      "salary_gbp": 27000,
+      "contract": "Full-time, office based",
+      "posted": "2026-12-17",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Degree, minimum 2:2",
+        "Has worked in a customer-focused environment",
+        "Has used a CRM system, preferably Salesforce"
+      ],
+      "about": "Processes and coordinates mobile orders from sale to billing.",
+      "how_to_apply": "Apply online via the Indeed listing.",
+      "url": "https://to.indeed.com/aavkp6csjqpk",
+      "source": "Indeed",
+      "category": "Admin and office",
+      "healthcare": false,
+      "gaps": [
+        "Salesforce or CRM experience (check the listing)"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "title": "Global Quality Document Administrator",
+      "employer": "Almac Group",
+      "location": "Craigavon",
+      "region": "ni",
+      "salary": "Not stated",
+      "salary_gbp": null,
+      "contract": "Not stated",
+      "posted": "2026-12-17",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Quality document administration at a pharma services company.",
+      "how_to_apply": "Apply through the LinkedIn listing.",
+      "url": "https://www.linkedin.com/jobs/view/4502709405",
+      "source": "LinkedIn alert",
+      "category": "Admin and office",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "title": "Visitor Information Advisor (part-time)",
+      "employer": "Honeycomb Jobs Limited (for Ards and North Down)",
+      "location": "Newtownards",
+      "region": "ni",
+      "salary": "£14.80 per hour",
+      "salary_gbp": 30784,
+      "contract": "Temporary, part-time",
+      "posted": null,
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Visitor information and customer-facing role in a council area.",
+      "how_to_apply": "Apply through the NIJobs listing.",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Visitor+Information+Advisor+Honeycomb+Jobs+Limited",
+      "source": "NIJobs alert email",
+      "category": "Customer service",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "title": "Product Technologist",
+      "employer": "Dunbia Group",
+      "location": "Dungannon",
+      "region": "ni",
+      "salary": "Not stated",
+      "salary_gbp": null,
+      "contract": "Full-time, Mon-Fri",
+      "posted": "2026-12-16",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Strong IT skills",
+        "Excellent communication skills",
+        "Detail-focused and able to meet deadlines"
+      ],
+      "about": "Supports the food safety and quality team on specifications, allergens, KPIs and complaints.",
+      "how_to_apply": "Apply through the LinkedIn listing.",
+      "url": "https://www.linkedin.com/jobs/view/4502660333",
+      "source": "LinkedIn alert",
+      "category": "Other",
+      "healthcare": false,
+      "gaps": [
+        "Food industry experience is advantageous, not essential"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "title": "Administrator, HR, Finance & Operations (part-time, home-based)",
+      "employer": "ACS Plus",
+      "location": "Remote (UK)",
+      "region": "remote",
+      "salary": "£15 per hour",
+      "salary_gbp": null,
+      "contract": "Part-time, about 25 hrs a week",
+      "posted": "2026-12-15",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Experience managing emails, phone enquiries and general admin",
+        "Good Microsoft Office and spreadsheet skills",
+        "Office visit in Luton/Hitchin area about 4 times a year"
+      ],
+      "about": "Home-based admin, HR and finance support for a small supported living company.",
+      "how_to_apply": "Send CV and a short covering statement via the Indeed listing.",
+      "url": "https://to.indeed.com/aav869fsbqg7",
+      "source": "Indeed",
+      "category": "Admin and office",
+      "healthcare": false,
+      "gaps": [
+        "Check they accept staff based in Northern Ireland"
+      ],
+      "first_seen": "2026-12-18"
+    },
+    {
+      "title": "Assistant Cost Analyst / Cost Analyst",
+      "employer": "Insight Cost Intelligence Limited",
+      "location": "Remote (UK)",
+      "region": "remote",
+      "salary": "£26,000 - £45,000",
+      "salary_gbp": 26000,
+      "contract": "Permanent",
+      "posted": "2026-12-15",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Strong numerical skills and Excel",
+        "Spots inconsistencies in data and explains findings",
+        "Study or experience in data analytics, maths or related field"
+      ],
+      "about": "Captures, validates and analyses project cost data for water and utilities clients.",
+      "how_to_apply": "Email CV and a short introduction to info@insightcostintelligence.co.uk, subject 'Cost Analyst Opportunity'.",
+      "url": "https://to.indeed.com/aafwjbj7qz72",
+      "source": "Indeed",
+      "category": "Data and analysis",
+      "healthcare": false,
+      "gaps": [
+        "Check they accept staff based in Northern Ireland"
+      ],
+      "first_seen": "2026-12-18"
     },
     {
       "salary": null,
