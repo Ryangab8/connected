@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "jobs": [
     {
       "title": "Deputy Store Manager - Ballysillan",
@@ -78,31 +78,6 @@
       "healthcare": true,
       "gaps": [],
       "first_seen": "2026-12-05"
-    },
-    {
-      "title": "Customer Service Advisor",
-      "employer": "EE",
-      "location": "Belfast (Riverside Tower)",
-      "region": "ni",
-      "salary": "£26,116 a year (£13.35 per hour) plus incentives",
-      "salary_gbp": 26116,
-      "contract": "Full-time, permanent",
-      "posted": "2026-11-17",
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "Phone-based customer service and billing queries",
-        "Good listening and problem-solving skills",
-        "Life experience and transferable skills welcomed"
-      ],
-      "about": "Phone-based billing and account support in EE's Belfast contact centre, with occasional home working.",
-      "how_to_apply": "Apply via the Indeed listing",
-      "url": "https://to.indeed.com/aadtk7qmg8wb",
-      "source": "Indeed",
-      "category": "Customer service",
-      "healthcare": true,
-      "gaps": [],
-      "first_seen": "2026-12-02"
     },
     {
       "title": "HR Administrator (9-month fixed term)",
@@ -287,6 +262,32 @@
       "source": "Indeed"
     },
     {
+      "posted": "2026-12-10",
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-19",
+      "title": "Service Coordinator",
+      "employer": "VANRATH (for a construction and infrastructure solutions provider)",
+      "location": "Antrim",
+      "region": "ni",
+      "salary": "£27,500 full-time (38 hours) or £18,500 part-time (25 hours)",
+      "salary_gbp": 18500,
+      "contract": "Permanent; full-time or part-time",
+      "setting": "desk",
+      "requirements": [
+        "Previous experience in administration, customer service or office support",
+        "Confident on the phone and by email",
+        "Good Microsoft Office (Outlook, Excel, Word)",
+        "Strong organisation and attention to detail"
+      ],
+      "about": "Books and schedules service jobs, keeps job records and paperwork, and keeps customers updated for a busy service department.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aajgbsrzq426",
+      "source": "Indeed",
+      "category": "Admin and office"
+    },
+    {
       "title": "Peatland Restoration Traineeship (6 posts)",
       "employer": "Ulster Wildlife",
       "location": "Belfast base, sites across Northern Ireland",
@@ -446,32 +447,6 @@
       "first_seen": "2026-12-05"
     },
     {
-      "title": "Invasive Species Field Officer",
-      "employer": "National Biodiversity Data Centre",
-      "location": "Carriganore, Waterford (hybrid working possible after an initial period on site)",
-      "region": "ireland",
-      "salary": "€40,905 to €58,146 (scale, 9 increments)",
-      "salary_gbp": 34769,
-      "contract": "Whole-time, 4-year contract",
-      "posted": null,
-      "closes": "2026-12-18",
-      "setting": "outdoors",
-      "requirements": [
-        "Level 8 degree relevant to biodiversity (ecology, environmental science and similar)",
-        "Knowledge of conservation issues across the island of Ireland",
-        "Research, reporting and organisation skills",
-        "Full clean Irish, EU or UK driving licence; right to work in Ireland"
-      ],
-      "about": "Field surveys and data collection on invasive species at high-risk pathway entry points, plus rapid response, monitoring equipment and citizen science, reporting to the invasive species programme manager.",
-      "how_to_apply": "Send a cover letter and CV as set out in the Candidate Information Booklet on the listing, by 5pm on 18 December 2026",
-      "url": "https://biodiversityireland.ie/we-are-recruiting-for-an-invasive-species-field-officer/",
-      "source": "National Biodiversity Data Centre website",
-      "category": "Conservation and ecology",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-30"
-    },
-    {
       "title": "Ecologist",
       "employer": "Scott Cawley Ltd.",
       "location": "Hybrid: Ireland (field, office and some remote work)",
@@ -499,58 +474,6 @@
         "Ecological report writing (build from her dissertation)"
       ],
       "first_seen": "2026-11-22"
-    },
-    {
-      "title": "Invasive Species Risk Officer",
-      "employer": "National Biodiversity Data Centre",
-      "location": "Carriganore, Waterford (hybrid working possible after an initial period on site)",
-      "region": "ireland",
-      "salary": "€40,905 to €58,146 (scale, 9 increments)",
-      "salary_gbp": 34769,
-      "contract": "Whole-time, 3-year contract",
-      "posted": null,
-      "closes": "2026-12-18",
-      "setting": "desk",
-      "requirements": [
-        "Level 8 degree relevant to biodiversity (ecology, environmental science and similar)",
-        "Knowledge of conservation issues across the island of Ireland",
-        "Research, reporting and organisation skills",
-        "Full clean Irish, EU or UK driving licence; right to work in Ireland"
-      ],
-      "about": "Desk-based role maintaining the Catalogue of Ireland's Non-native Species, risk assessment methods and risk register, and supporting horizon scanning.",
-      "how_to_apply": "Send a cover letter and CV as set out in the Candidate Information Booklet on the listing, by 5pm on 18 December 2026",
-      "url": "https://biodiversityireland.ie/we-are-recruiting-for-an-invasive-species-risk-officer/",
-      "source": "National Biodiversity Data Centre website",
-      "category": "Conservation and ecology",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-30"
-    },
-    {
-      "title": "Invasive Species Strategy Officer",
-      "employer": "National Biodiversity Data Centre",
-      "location": "Carriganore, Waterford (hybrid working possible after an initial period on site)",
-      "region": "ireland",
-      "salary": "€40,905 to €58,146 (scale, 9 increments)",
-      "salary_gbp": 34769,
-      "contract": "Whole-time, 4-year contract",
-      "posted": null,
-      "closes": "2026-12-18",
-      "setting": "desk",
-      "requirements": [
-        "Level 8 degree relevant to biodiversity (ecology, environmental science and similar)",
-        "Knowledge of conservation issues across the island of Ireland",
-        "Research, reporting and organisation skills",
-        "Full clean Irish, EU or UK driving licence; right to work in Ireland"
-      ],
-      "about": "Stakeholder engagement and workshops to help draft and deliver an Invasive Species Strategy for Ireland.",
-      "how_to_apply": "Send a cover letter and CV as set out in the Candidate Information Booklet on the listing, by 5pm on 18 December 2026",
-      "url": "https://biodiversityireland.ie/we-are-recruiting-for-an-invasive-species-strategy-officer/",
-      "source": "National Biodiversity Data Centre website",
-      "category": "Conservation and ecology",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-30"
     },
     {
       "salary": null,
@@ -770,6 +693,55 @@
       "how_to_apply": "Search NIJobs for \"Quality Sampling and Testing Technician\" (VANRATH) and apply on the listing",
       "url": "https://www.nijobs.com/#quality-sampling-testing-technician-vanrath",
       "source": "NIJobs alert"
+    },
+    {
+      "posted": null,
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-19",
+      "title": "Laboratory Technician",
+      "employer": "Precision Analysis",
+      "location": "Belfast, County Antrim",
+      "region": "ni",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Permanent",
+      "setting": "mixed",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Laboratory technician role preparing, testing and analysing raw materials.",
+      "how_to_apply": "Apply via NIJobs (search for the job title and employer)",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Laboratory+Technician+Precision+Analysis",
+      "source": "NIJobs alert",
+      "category": "Environmental and lab"
+    },
+    {
+      "posted": null,
+      "closes": "2026-12-31",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-19",
+      "title": "Serum Formulation Scientist",
+      "employer": "Randox Laboratories Ltd",
+      "location": "Antrim, County Antrim (Randox Science Park)",
+      "region": "ni",
+      "salary": "£28,000 to £30,000 per annum",
+      "salary_gbp": 28000,
+      "contract": "Permanent, full-time (40 hours; 7am to 5.40pm Monday to Thursday, occasional night shift)",
+      "setting": "mixed",
+      "requirements": [
+        "Bachelor's degree in chemistry or a life science subject",
+        "Attention to detail and strong numerical skills for scientific calculations",
+        "Able to run laboratory equipment and analytical instruments",
+        "Flexible start and finish times; occasional night shift"
+      ],
+      "about": "Formulates and filters serum-based quality control products in a lab, following SOPs and keeping accurate formulation records.",
+      "how_to_apply": "Apply on the Randox careers page (reached through the NIJobs listing)",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Serum+Formulation+Scientist+Randox+Laboratories+Ltd",
+      "source": "NIJobs recommendation email",
+      "category": "Environmental and lab"
     },
     {
       "salary_gbp": 24937,
@@ -1057,58 +1029,6 @@
       "first_seen": "2026-12-17"
     },
     {
-      "title": "Fisheries Officer (DAERA Inland Fisheries Inspectorate)",
-      "employer": "DAERA via JDR Recruitment",
-      "location": "Clare House, Belfast",
-      "region": "ni",
-      "salary": "£17.43 per hour",
-      "salary_gbp": null,
-      "contract": "Temporary agency assignment, 37 hours, 30 Nov 2026 to 31 May 2027",
-      "posted": "2026-11-18",
-      "closes": null,
-      "setting": "mixed",
-      "requirements": [
-        "GCSE English and Maths, plus A Levels",
-        "Full Microsoft Office experience or qualification",
-        "Standard security clearance"
-      ],
-      "about": "Supports salmon and inland fisheries management: fish stock monitoring, enforcement support, permissions, reporting and stakeholder engagement (a degree in biological or environmental science and aquatic ecology are desirable).",
-      "how_to_apply": "Apply with an up-to-date CV through the Indeed listing",
-      "url": "https://to.indeed.com/aayl242g4z9b",
-      "source": "Indeed",
-      "category": "Civil service",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-26"
-    },
-    {
-      "title": "Scientific Officer, Trace Organics Analysis and Screening (DAERA Water Chemistry)",
-      "employer": "DAERA via JDR Recruitment",
-      "location": "NIEA, Lisburn, County Antrim",
-      "region": "ni",
-      "salary": "£17.43 per hour",
-      "salary_gbp": null,
-      "contract": "Temporary agency assignment, 37 hours, 30 Nov 2026 to 23 April 2027",
-      "posted": "2026-11-18",
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "HNC, HND or higher in chemistry, biochemistry or environmental science",
-        "One year of chemical analysis experience (academic work, volunteering or employment can count)",
-        "Standard security clearance"
-      ],
-      "about": "Laboratory role analysing pollution and screening samples with mass spectrometry for environmental monitoring, under an ISO 17025 quality system.",
-      "how_to_apply": "Apply with an up-to-date CV through the Indeed listing",
-      "url": "https://to.indeed.com/aacq6lmlz42k",
-      "source": "Indeed",
-      "category": "Civil service",
-      "healthcare": false,
-      "gaps": [
-        "One year of chemical analysis experience (degree lab work and her AFBI internship may count; check with the recruiter)"
-      ],
-      "first_seen": "2026-11-26"
-    },
-    {
       "title": "Environmental Scientific Officer - Lisburn",
       "employer": "NIEA via JDR Recruitment",
       "location": "Hybrid: Lisburn (NIEA), office days not stated",
@@ -1392,6 +1312,29 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-18"
+    },
+    {
+      "posted": null,
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-19",
+      "title": "Supervisor (SuperValu Kings Road)",
+      "employer": "Musgrave NI",
+      "location": "Belfast",
+      "region": "ni",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Permanent",
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Retail supervisor role at a SuperValu store in east Belfast.",
+      "how_to_apply": "Apply via NIJobs (search for the job title and employer)",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Supervisor+Musgrave+NI",
+      "source": "NIJobs alert",
+      "category": "Management and team leading"
     },
     {
       "salary": "£36,000 to £38,000 plus bonus",
@@ -1864,31 +1807,6 @@
       "source": "Indeed"
     },
     {
-      "salary": "£28,000-£32,000",
-      "salary_gbp": 28000,
-      "closes": null,
-      "category": "Customer service",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-29",
-      "title": "Customer Service Administrator",
-      "employer": "McCulla Ireland Limited",
-      "location": "Lisburn, County Antrim",
-      "region": "ni",
-      "contract": "Full-time, permanent (Mon-Fri 9am-6pm)",
-      "posted": "2026-11-18",
-      "setting": "desk",
-      "requirements": [
-        "Proven record in a busy administrative role, ideally customer service",
-        "Strong Microsoft Office skills (Word, Excel, Outlook)",
-        "Attention to detail with manifests and reports"
-      ],
-      "about": "Handles customer queries and complaints, checks transport manifests and produces daily and weekly client reports for a logistics company.",
-      "how_to_apply": "Apply through the Indeed listing",
-      "url": "https://to.indeed.com/aa9h6y2ycp88",
-      "source": "Indeed"
-    },
-    {
       "title": "Assistant Store Manager",
       "employer": "Malone & Smyth (Neptune Belfast)",
       "location": "Belfast",
@@ -2001,30 +1919,6 @@
       "about": "Supervises sales assistants in a Spar store: training, stock, ordering and till procedures.",
       "how_to_apply": "Send your CV and a cover letter, as set out in the Indeed listing",
       "url": "https://to.indeed.com/aa7mgr2pfb2v",
-      "source": "Indeed",
-      "category": "Management and team leading",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-29"
-    },
-    {
-      "title": "Cafe Manager",
-      "employer": "Tesco",
-      "location": "Newtownabbey",
-      "region": "ni",
-      "salary": "Not stated",
-      "salary_gbp": null,
-      "contract": "Full-time",
-      "posted": "2026-11-18",
-      "closes": null,
-      "setting": "mixed",
-      "requirements": [
-        "Hospitality background at supervisory level or above",
-        "People management skills"
-      ],
-      "about": "Runs a Tesco cafe, its team and its sales and food safety standards.",
-      "how_to_apply": "Apply through the Indeed listing",
-      "url": "https://to.indeed.com/aalzbd4hk7hh",
       "source": "Indeed",
       "category": "Management and team leading",
       "healthcare": false,
@@ -2146,30 +2040,6 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-30"
-    },
-    {
-      "title": "Assistant Cafe Manager",
-      "employer": "Creative Gardens",
-      "location": "Ballymena",
-      "region": "ni",
-      "salary": "£15.00 per hour",
-      "salary_gbp": 31200,
-      "contract": "Full-time, no late nights",
-      "posted": "2026-11-16",
-      "closes": null,
-      "setting": "mixed",
-      "requirements": [
-        "Customer service skills",
-        "Cafe or hospitality experience preferred"
-      ],
-      "about": "Supervises staff and serves food and drinks in a garden centre cafe.",
-      "how_to_apply": "Apply through the Indeed listing",
-      "url": "https://to.indeed.com/aapxvbdysggr",
-      "source": "Indeed",
-      "category": "Coffee shop and hospitality",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-29"
     },
     {
       "title": "Clinic Administrator",
@@ -3006,57 +2876,6 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-01"
-    },
-    {
-      "title": "Head Barista / Supervisor - Black Sheep Coffee AbbeyCentre",
-      "employer": "Bannon & Bannon Property Holdings Ltd",
-      "location": "Newtownabbey, Northern Ireland",
-      "region": "ni",
-      "salary": "£13.35 per hour",
-      "salary_gbp": null,
-      "contract": "Full-time (32 hours)",
-      "posted": "2026-11-18",
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "Previous management experience in coffee or food service",
-        "Strong communication and multitasking",
-        "Flexible availability including early, evening and weekend shifts"
-      ],
-      "about": "Lead the front-of-house team at a Black Sheep Coffee branch: service, cash-up and stock orders.",
-      "how_to_apply": "Apply via the Indeed listing",
-      "url": "https://to.indeed.com/aah8qgd4zkc2",
-      "source": "Indeed",
-      "category": "Management and team leading",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-12-01"
-    },
-    {
-      "title": "Deputy Manager",
-      "employer": "Halfords",
-      "location": "Lisburn",
-      "region": "ni",
-      "salary": "Not stated",
-      "salary_gbp": null,
-      "contract": "Full-time",
-      "posted": "2026-11-18",
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "A year of managerial experience in a retail sales environment",
-        "Coaching and managing colleagues",
-        "Health and safety and operational compliance",
-        "Microsoft Word, Excel and PowerPoint"
-      ],
-      "about": "Deputy to the store manager in a Halfords retail store, running daily operations and coaching the team.",
-      "how_to_apply": "Apply via the Indeed listing",
-      "url": "https://to.indeed.com/aa24r6r6hrxj",
-      "source": "Indeed",
-      "category": "Management and team leading",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-12-02"
     },
     {
       "title": "ATM Processing Supervisor",
@@ -3924,29 +3743,6 @@
       "contract": null
     },
     {
-      "salary": "£24,465",
-      "salary_gbp": 24465,
-      "closes": "2026-12-18",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-12-07",
-      "title": "Clerical Officer Band 2",
-      "employer": "Belfast Health and Social Care Trust",
-      "location": "McKinney House, Belfast",
-      "region": "ni",
-      "contract": "Permanent, full-time",
-      "posted": "2026-12-04",
-      "setting": "desk",
-      "requirements": [
-        "Full criteria in the Trust's online job description; check before applying"
-      ],
-      "about": "Entry-level clerical and administrative support in an NHS trust.",
-      "how_to_apply": "Online through the Trust's application portal (button on the LinkedIn listing)",
-      "url": "https://www.linkedin.com/jobs/view/4498597350",
-      "source": "LinkedIn",
-      "category": "Admin and office"
-    },
-    {
       "salary": "Up to £33,000",
       "salary_gbp": 33000,
       "closes": null,
@@ -3994,6 +3790,31 @@
       "about": "Answers phone calls and emails for an online seller of kids' electric bikes and scooters, using AI tools to look up orders.",
       "how_to_apply": "Apply through the Indeed listing",
       "url": "https://to.indeed.com/aawp7n9z86xh",
+      "source": "Indeed",
+      "category": "Customer service"
+    },
+    {
+      "posted": "2026-12-14",
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-19",
+      "title": "Customer Liaison Executive",
+      "employer": "Isuzu Truck UK Ltd",
+      "location": "Remote (UK)",
+      "region": "remote",
+      "salary": "£30,000 to £35,000",
+      "salary_gbp": 30000,
+      "contract": "Permanent",
+      "setting": "desk",
+      "requirements": [
+        "Experience in a customer-facing role",
+        "Computer literate",
+        "Excellent communication and organisation"
+      ],
+      "about": "Makes courtesy calls to truck owners, handles their issues and complaints and tracks vehicle problems with dealers; the listing does not say whether NI-based staff are accepted, so check before applying.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aabs7vrcyflj",
       "source": "Indeed",
       "category": "Customer service"
     },
@@ -4169,31 +3990,6 @@
       "about": "Reception and admin at a GP practice: first point of contact for patients, appointments, prescription requests and clerical work.",
       "how_to_apply": "Apply through the Indeed listing",
       "url": "https://to.indeed.com/aa2vpjq429cl",
-      "source": "Indeed",
-      "category": "Admin and office"
-    },
-    {
-      "salary": "£23,000 - £24,500 a year",
-      "salary_gbp": 23000,
-      "closes": null,
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-12-09",
-      "posted": "2026-11-16",
-      "title": "Office Administrator",
-      "employer": "Gibbons & Law LLP",
-      "location": "Belfast",
-      "region": "ni",
-      "contract": "Permanent, full-time",
-      "setting": "desk",
-      "requirements": [
-        "Proficiency in Microsoft Office (Word, Excel, Outlook)",
-        "Excellent organisation, time management and attention to detail",
-        "Professional telephone manner and discretion with confidential information"
-      ],
-      "about": "Admin support to solicitors at a legal practice: client files, diaries, correspondence and basic accounts admin.",
-      "how_to_apply": "Apply through the Indeed listing",
-      "url": "https://to.indeed.com/aav7txfhxhph",
       "source": "Indeed",
       "category": "Admin and office"
     },
