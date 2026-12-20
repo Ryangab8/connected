@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "jobs": [
     {
       "title": "Deputy Store Manager - Ballysillan",
@@ -445,35 +445,6 @@
         "Access to a vehicle (she has a full licence)"
       ],
       "first_seen": "2026-12-05"
-    },
-    {
-      "title": "Ecologist",
-      "employer": "Scott Cawley Ltd.",
-      "location": "Hybrid: Ireland (field, office and some remote work)",
-      "region": "ireland",
-      "salary": null,
-      "salary_gbp": null,
-      "contract": "Full-time",
-      "posted": "2026-11-19",
-      "closes": null,
-      "setting": "mixed",
-      "requirements": [
-        "Relevant degree in ecology, environmental science or similar",
-        "Field survey skills (habitat surveys, species ID, data collection)",
-        "Technical ecological report writing; GIS or mapping skills",
-        "Full driving licence"
-      ],
-      "about": "Entry-level ecologist role mixing field surveys, report writing and data analysis for Irish ecological consultancy projects.",
-      "how_to_apply": "Apply through the LinkedIn listing",
-      "url": "https://ie.linkedin.com/jobs/view/ecologist-at-scott-cawley-ltd-4490879951",
-      "source": "LinkedIn",
-      "category": "Conservation and ecology",
-      "healthcare": false,
-      "gaps": [
-        "GIS skills (a short QGIS course covers this)",
-        "Ecological report writing (build from her dissertation)"
-      ],
-      "first_seen": "2026-11-22"
     },
     {
       "salary": null,
@@ -1362,6 +1333,31 @@
       "category": "Management and team leading"
     },
     {
+      "salary": "£15.00 per hour plus sales bonus",
+      "salary_gbp": null,
+      "contract": "Permanent per listing, part-time (25-30 hours a week)",
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-20",
+      "title": "E-Bike Sales & Store Lead",
+      "employer": "U:Move E-Bikes",
+      "location": "Belfast (Titanic Quarter)",
+      "region": "ni",
+      "posted": "2026-12-14",
+      "setting": "mixed",
+      "requirements": [
+        "Reliable, organised and good with people",
+        "Able to run the store independently",
+        "No e-bike or degree needed; retail or customer service experience preferred"
+      ],
+      "about": "Run a Belfast e-bike experience store: customers, enquiries, sales, deliveries and opening and closing.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aarj7wpsrkg8",
+      "source": "Indeed",
+      "category": "Management and team leading"
+    },
+    {
       "title": "External Affairs Officer",
       "employer": "National Trust",
       "location": "County Down",
@@ -1948,6 +1944,32 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-29"
+    },
+    {
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Permanent, full-time (37.5 hours), including evenings and weekends",
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-20",
+      "title": "Deli Supervisor (Centra Foxes Glen)",
+      "employer": "Musgrave Retail Partners Ireland",
+      "location": "Belfast",
+      "region": "ni",
+      "posted": "2026-11-24",
+      "setting": "mixed",
+      "requirements": [
+        "1 year's recent experience in a busy cafe, deli or food-to-go environment",
+        "GCSE maths and English grade C or above",
+        "Working knowledge of food safety (HACCP, Natasha's Law)",
+        "Microsoft Office"
+      ],
+      "about": "Run the deli, food to go, hot food and bakery counter and lead the team.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aa97zybznhgh",
+      "source": "Indeed",
+      "category": "Management and team leading"
     },
     {
       "title": "Retail Assistant Manager",
@@ -2667,6 +2689,56 @@
       "first_seen": "2026-12-12"
     },
     {
+      "salary": "Up to £13.06 per hour",
+      "salary_gbp": null,
+      "contract": "Permanent, part-time (18 hours a week), evenings and weekends",
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-20",
+      "title": "Hotel Kitchen Team Member (Belfast International Airport)",
+      "employer": "Premier Inn",
+      "location": "Belfast (Belfast International Airport)",
+      "region": "ni",
+      "posted": "2026-12-18",
+      "setting": "mixed",
+      "requirements": [
+        "No hotel or kitchen experience needed",
+        "Reliable and happy to work in a team",
+        "Evenings and weekends"
+      ],
+      "about": "Prepare, cook and serve breakfast and dinner in a hotel kitchen.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aajfh4z8rt8g",
+      "source": "Indeed",
+      "category": "Coffee shop and hospitality"
+    },
+    {
+      "salary": "Competitive (not stated)",
+      "salary_gbp": null,
+      "contract": "Casual, full-time hours",
+      "closes": "2026-12-30",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-20",
+      "title": "F&B Assistant",
+      "employer": "The Bedford Hotel Belfast",
+      "location": "Belfast city centre",
+      "region": "ni",
+      "posted": "2026-11-30",
+      "setting": "mixed",
+      "requirements": [
+        "Previous food and beverage experience, ideally in a hotel",
+        "Strong customer service",
+        "Flexible shifts including evenings and weekends"
+      ],
+      "about": "Restaurant and cafe bar service in a new boutique hotel.",
+      "how_to_apply": "Apply through the Indeed listing; closing date 30 December 2026",
+      "url": "https://to.indeed.com/aa7bqlm6p4fp",
+      "source": "Indeed",
+      "category": "Coffee shop and hospitality"
+    },
+    {
       "title": "Assistant Store Manager",
       "employer": "Connexus UK",
       "location": "Armagh",
@@ -2851,57 +2923,6 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-01"
-    },
-    {
-      "title": "Retail Store Manager",
-      "employer": "Clarks",
-      "location": "Belfast",
-      "region": "ni",
-      "salary": "Up to £36,000 per year",
-      "salary_gbp": null,
-      "contract": "Full-time",
-      "posted": "2026-11-19",
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "Proven retail management experience leading a team",
-        "Flexible for a 7-day shift pattern",
-        "Proficient with POS and basic Microsoft Office or Google Workspace"
-      ],
-      "about": "Run a Belfast Clarks store: team, sales targets, inventory and cash handling.",
-      "how_to_apply": "Apply via the Indeed listing",
-      "url": "https://to.indeed.com/aaqplnnsrskj",
-      "source": "Indeed",
-      "category": "Management and team leading",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-12-01"
-    },
-    {
-      "title": "ATM Processing Supervisor",
-      "employer": "Security Plus Ltd (Pivotal Sec Plus)",
-      "location": "Belfast",
-      "region": "ni",
-      "salary": "£36,000 per year",
-      "salary_gbp": 36000,
-      "contract": "Full-time, permanent",
-      "posted": "2026-11-19",
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "Supervising or leading a team",
-        "Excel and Outlook, attention to detail",
-        "Health and safety procedures",
-        "Full five-year checkable employment or academic history"
-      ],
-      "about": "Supervises the ATM cash processing team, checking accuracy, rotas and reconciliations at a secure cash-handling site.",
-      "how_to_apply": "Apply via the Indeed listing",
-      "url": "https://to.indeed.com/aaqnv6hwxftn",
-      "source": "Indeed",
-      "category": "Management and team leading",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-12-02"
     },
     {
       "title": "Floor Supervisor",
@@ -3844,6 +3865,31 @@
       "first_seen": "2026-12-12"
     },
     {
+      "salary": "£13 to £17.50 per hour",
+      "salary_gbp": null,
+      "contract": "Part-time (4 hours a week to start, scope for more), fully remote",
+      "closes": "2026-12-22",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-20",
+      "title": "Customer Success Assistant (remote)",
+      "employer": "The Keys Coach",
+      "location": "Remote (UK)",
+      "region": "remote",
+      "posted": "2026-12-08",
+      "setting": "desk",
+      "requirements": [
+        "Warm, clear written English",
+        "Reliable and organised",
+        "Own computer and internet"
+      ],
+      "about": "Reply to piano students' emails and support questions for an online piano-teaching business.",
+      "how_to_apply": "Apply on the employer's application page (learn.thekeyscoach.com/jobs/customer-success-assistant), not through Indeed; includes a short video intro",
+      "url": "https://to.indeed.com/aamkdzjckz9q",
+      "source": "Indeed",
+      "category": "Customer service"
+    },
+    {
       "salary": "£14.50-£16.00 per hour (15 hours a week)",
       "salary_gbp": 11310,
       "closes": null,
@@ -4184,6 +4230,129 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-16"
+    },
+    {
+      "salary": "£27,485 to £30,162 (Band 4)",
+      "salary_gbp": 27485,
+      "contract": "Permanent, full-time",
+      "closes": "2026-12-31",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-20",
+      "title": "Administration Officer CAAS - Band 4",
+      "employer": "Belfast Health and Social Care Trust",
+      "location": "Belfast (Everton Centre, Dept of Clinical Psychology)",
+      "region": "ni",
+      "posted": "2026-12-19",
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Administrative support for the Department of Clinical Psychology at the Belfast Trust.",
+      "how_to_apply": "Online application through the Belfast Trust recruitment portal (save the job description before applying)",
+      "url": "https://www.linkedin.com/jobs/view/4502025513",
+      "source": "LinkedIn job alert email",
+      "category": "Admin and office"
+    },
+    {
+      "salary": "£24,937 to £26,598 (Band 3)",
+      "salary_gbp": 24937,
+      "contract": "Waiting list for permanent, temporary or part-time posts",
+      "closes": "2026-12-31",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-20",
+      "title": "Waiting List - Higher Clerical Officer, Estates - Band 3",
+      "employer": "Belfast Health and Social Care Trust",
+      "location": "Belfast",
+      "region": "ni",
+      "posted": "2026-12-17",
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Clerical and administrative support in the Trust's Estates team; applications create a waiting list.",
+      "how_to_apply": "Online application through the Belfast Trust recruitment portal (save the job description before applying)",
+      "url": "https://www.linkedin.com/jobs/view/4502015910",
+      "source": "LinkedIn job alert email",
+      "category": "Admin and office"
+    },
+    {
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Permanent, full-time (37.5 hours)",
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-20",
+      "title": "People & Culture Administrator",
+      "employer": "3173",
+      "location": "Belfast",
+      "region": "ni",
+      "posted": "2026-11-25",
+      "setting": "desk",
+      "requirements": [
+        "Degree or relevant experience",
+        "Previous admin or business experience (or aptitude)",
+        "Good Excel, Word and Outlook",
+        "Confidentiality and attention to detail"
+      ],
+      "about": "Entry-level HR support: employee queries, records under GDPR, onboarding and recruitment admin. No HR experience needed.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aatgcxsvqgcy",
+      "source": "Indeed",
+      "category": "Admin and office"
+    },
+    {
+      "salary": "£27,000 pro rata",
+      "salary_gbp": null,
+      "contract": "Temporary, part-time (22.5 hours, 3 days a week), start January 2027",
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-20",
+      "title": "Administrative Assistant (Temporary) - Clerk's Office",
+      "employer": "Presbyterian Church in Ireland",
+      "location": "Belfast (Assembly Buildings)",
+      "region": "ni",
+      "posted": "2026-12-15",
+      "setting": "desk",
+      "requirements": [
+        "A-level or equivalent; GCSE English and maths grade C or above",
+        "Previous administrative experience",
+        "Microsoft Office, especially Outlook, Teams and Excel",
+        "Experience of financial records; willing to work within the church's Christian ethos"
+      ],
+      "about": "Administrative support for the Clerk's Office and Operations Directorate, including committee papers and records.",
+      "how_to_apply": "Apply through the Indeed listing; the post may close early if enough applications arrive",
+      "url": "https://to.indeed.com/aawnfrcyy82l",
+      "source": "Indeed",
+      "category": "Admin and office"
+    },
+    {
+      "salary": "£25,420 to £40,220 per year as listed (3 days a week); \"to suit experience\"",
+      "salary_gbp": null,
+      "contract": "Permanent, part-time (Mon, Tue, Fri)",
+      "closes": null,
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-20",
+      "title": "Sales Administrator (part-time)",
+      "employer": "Bronz-Glow Ireland Ltd",
+      "location": "Bangor",
+      "region": "ni",
+      "posted": "2026-12-18",
+      "setting": "desk",
+      "requirements": [
+        "Previous sales or office administration experience",
+        "Good Excel and Outlook",
+        "Professional telephone and email manner"
+      ],
+      "about": "Customer enquiries, quotations and sales orders for an HVAC coatings supplier's Ireland team.",
+      "how_to_apply": "Send a CV and a short introduction through the Indeed listing; interviews are on 11 February 2027",
+      "url": "https://to.indeed.com/aapgjns6tf9f",
+      "source": "Indeed",
+      "category": "Admin and office"
     },
     {
       "title": "Admin Officer (PIP)",
