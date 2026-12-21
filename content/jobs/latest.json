@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "jobs": [
     {
       "title": "Deputy Store Manager - Ballysillan",
@@ -5534,6 +5534,75 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-17"
+    },
+    {
+      "title": "Hotel Duty Manager",
+      "employer": "Alchemy Recruitment Solutions (4-star hotel)",
+      "location": "Belfast city centre",
+      "region": "ni",
+      "salary": "£30,000 - £32,000 per annum",
+      "salary_gbp": 30000,
+      "contract": "Permanent",
+      "posted": null,
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Duty manager role at a 4-star hotel in Belfast city centre, leading shifts and the front-of-house team.",
+      "how_to_apply": "Apply through the NIJobs listing",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Hotel+Duty+Manager+Alchemy+Recruitment+Solutions",
+      "source": "NIJobs alert",
+      "category": "Management and team leading",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "title": "Production Line Supervisor",
+      "employer": "VickerStock (chilled ready-meal manufacturer)",
+      "location": "Belfast",
+      "region": "ni",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Permanent",
+      "posted": null,
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Supervisor on the production line at a growing chilled ready-meal manufacturer.",
+      "how_to_apply": "Apply through the NIJobs listing",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Production+Line+Supervisor+VickerStock",
+      "source": "NIJobs alert",
+      "category": "Management and team leading",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "title": "Compliance/Support Person",
+      "employer": "First Choice Selection Services Ltd",
+      "location": "Belfast",
+      "region": "ni",
+      "salary": "£26,000 per annum",
+      "salary_gbp": 26000,
+      "contract": "Permanent",
+      "posted": null,
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Compliance and support role at a recruitment services company.",
+      "how_to_apply": "Apply through the NIJobs listing",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Compliance+Support+Person+First+Choice+Selection+Services",
+      "source": "NIJobs alert",
+      "category": "Admin and office",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-21"
     }
   ]
 }
