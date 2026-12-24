@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "jobs": [
     {
       "title": "Deputy Store Manager - Ballysillan",
@@ -590,6 +590,29 @@
       "first_seen": "2026-12-16"
     },
     {
+      "title": "Laboratory Technician (Maternity Cover)",
+      "employer": "Queen's University Belfast",
+      "location": "Belfast, County Antrim",
+      "region": "ni",
+      "salary": "£33,312 - £38,204 per annum",
+      "salary_gbp": 33312,
+      "contract": "Temporary (maternity cover)",
+      "posted": "2026-12-24",
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Laboratory technician cover post at Queen's University Belfast; the alert gives few details.",
+      "how_to_apply": "Apply via NIJobs (search for the job title and employer)",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Laboratory+Technician+Queens+University",
+      "source": "NIJobs alert",
+      "category": "Environmental and lab",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-24"
+    },
+    {
       "title": "Laboratory Technician (Microbiology)",
       "employer": "Andersen Caledonia",
       "location": "Belfast",
@@ -881,6 +904,29 @@
       "first_seen": "2026-12-05"
     },
     {
+      "title": "Quality Assistant",
+      "employer": "Biopax Limited",
+      "location": "Belfast, County Antrim",
+      "region": "ni",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Permanent",
+      "posted": "2026-12-24",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Quality role at Biopax in Belfast; the alert gives few details.",
+      "how_to_apply": "Apply via NIJobs (search for the job title and employer)",
+      "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Quality+Assistant+Biopax+Limited",
+      "source": "NIJobs alert",
+      "category": "Environmental and lab",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-24"
+    },
+    {
       "salary": "£29,000 - £35,100 per annum",
       "salary_gbp": 29000,
       "closes": null,
@@ -1148,29 +1194,6 @@
     {
       "salary": null,
       "salary_gbp": null,
-      "closes": "2026-12-23",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-12-09",
-      "posted": "2026-12-09",
-      "title": "Clerical Officer Grade III (FET)",
-      "employer": "Waterford and Wexford Education and Training Board",
-      "location": "Enniscorthy, Co. Wexford",
-      "region": "ireland",
-      "contract": "Permanent",
-      "setting": "desk",
-      "requirements": [
-        "Full criteria on the listing; check before applying"
-      ],
-      "about": "Entry clerical grade in a further education and training centre; full criteria are on the WWETB careers page.",
-      "how_to_apply": "Apply through publicjobs.ie (details at careers.wwetb.ie)",
-      "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11613-Clerical-Officer-Grade-III-FET/en-GB",
-      "source": "publicjobs.ie",
-      "category": "Civil service"
-    },
-    {
-      "salary": null,
-      "salary_gbp": null,
       "closes": "2027-01-06",
       "healthcare": false,
       "gaps": [],
@@ -1381,29 +1404,6 @@
       "category": "Management and team leading"
     },
     {
-      "title": "External Affairs Officer",
-      "employer": "National Trust",
-      "location": "County Down",
-      "region": "ni",
-      "salary": "£24,773 per annum",
-      "salary_gbp": 24773,
-      "contract": "Temporary",
-      "posted": "2026-11-23",
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "Full criteria on the listing; check before applying"
-      ],
-      "about": "Outreach and external affairs role at a conservation organisation in County Down, as listed in the NIJobs alert (details not readable automatically).",
-      "how_to_apply": "Apply through the NIJobs listing",
-      "url": "https://www.nijobs.com/#external-affairs-officer-national-trust",
-      "source": "NIJobs",
-      "category": "Charity and fundraising",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-23"
-    },
-    {
       "title": "Growth & Development Officer",
       "employer": "Girlguiding Ulster",
       "location": "Holywood, County Down",
@@ -1450,6 +1450,32 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-16"
+    },
+    {
+      "title": "Supporter Care Administrator",
+      "employer": "Gen Tech Specialist Recruitment Solutions (for a local charity)",
+      "location": "Newtownabbey",
+      "region": "ni",
+      "salary": "£14.13 per hour",
+      "salary_gbp": 24982,
+      "contract": "Temporary, full-time (34 hours a week)",
+      "posted": "2026-12-21",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "GCSE English and Maths grade C or above plus six months' customer-focused admin experience, or one year's admin experience",
+        "Competent in Outlook, Excel and Word, with database record-keeping",
+        "Accurate data entry",
+        "Flexible for occasional evenings, weekends and events"
+      ],
+      "about": "First point of contact for charity supporters, keeping donation, Gift Aid and supporter records accurate in the fundraising database.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aajjhp8f9ypx",
+      "source": "Indeed",
+      "category": "Charity and fundraising",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-24"
     },
     {
       "salary_gbp": null,
@@ -1519,31 +1545,6 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-12"
-    },
-    {
-      "title": "Technical Administrator (Science)",
-      "employer": "Honeycomb Jobs (for a local science supplier)",
-      "location": "Belfast",
-      "region": "ni",
-      "salary": "£26,000-£28,000",
-      "salary_gbp": 26000,
-      "contract": "Permanent, full-time",
-      "posted": "2026-11-20",
-      "closes": null,
-      "setting": "desk",
-      "requirements": [
-        "Recent graduate, ideally in a science subject",
-        "Administration or customer service experience",
-        "Confident communicator"
-      ],
-      "about": "Supports a sales team by handling orders, quotes and customer enquiries for scientific products; one day a week from home after probation.",
-      "how_to_apply": "Send your CV through the Indeed listing",
-      "url": "https://to.indeed.com/aawrk9trtmny",
-      "source": "Indeed",
-      "category": "Admin and office",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-29"
     },
     {
       "title": "Symology Administrator (Street Works)",
@@ -1801,53 +1802,56 @@
       "source": "Indeed"
     },
     {
-      "salary": null,
-      "salary_gbp": null,
-      "closes": null,
-      "category": "Management and team leading",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-29",
-      "title": "Supervisor (32 hours, flexible)",
-      "employer": "Søstrene Grene",
-      "location": "Belfast (Forestside)",
-      "region": "ni",
-      "contract": "Permanent, 32 hours a week",
-      "posted": "2026-11-23",
-      "setting": "mixed",
-      "requirements": [
-        "1 year as a retail supervisor",
-        "Right to work in the UK",
-        "Keyholder duties, cash handling and staff training"
-      ],
-      "about": "Supervises the shop floor, trains new starters and handles deliveries, cashing up and keyholding in a Belfast homeware store.",
-      "how_to_apply": "Apply through the Indeed listing",
-      "url": "https://to.indeed.com/aa9qq72zrspt",
-      "source": "Indeed"
-    },
-    {
       "title": "Assistant Store Manager",
-      "employer": "Malone & Smyth (Neptune Belfast)",
+      "employer": "Hotel Chocolat",
       "location": "Belfast",
       "region": "ni",
       "salary": null,
       "salary_gbp": null,
-      "contract": "Permanent, full-time (Monday to Saturday)",
-      "posted": "2026-11-23",
+      "contract": "Not stated",
+      "posted": "2026-12-23",
       "closes": null,
       "setting": "mixed",
       "requirements": [
-        "Experience managing a retail team",
-        "Confidence with sales administration"
+        "Background in hospitality, a cafe or premium retail with excellent customer experience",
+        "Understanding of P&L responsibility",
+        "Good Excel, Word and Outlook",
+        "Strong communication and teamwork"
       ],
-      "about": "Leads a shop-floor team of three in a furniture and interiors showroom; quarterly sales bonus and 33 days' holiday.",
-      "how_to_apply": "Email your CV to joe@maloneandsmyth.com",
-      "url": "https://to.indeed.com/aacphyznhnwc",
+      "about": "Runs the store in the Store Manager's absence, driving sales and KPIs and coaching the team.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aassmjy8h9tc",
       "source": "Indeed",
       "category": "Management and team leading",
       "healthcare": false,
       "gaps": [],
-      "first_seen": "2026-11-29"
+      "first_seen": "2026-12-24"
+    },
+    {
+      "title": "Assistant Manager (Bob and Berts, Lisburn)",
+      "employer": "Sandy Park",
+      "location": "Lisburn",
+      "region": "ni",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Permanent, full-time (37.5 hours, day shifts)",
+      "posted": "2026-12-21",
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "2+ years supervising or managing in hospitality, ideally a coffee shop",
+        "Barista skills (espresso, milk steaming)",
+        "Leading, training and coaching a team",
+        "Flexible for early mornings and weekends"
+      ],
+      "about": "Assistant manager of a Bob and Berts coffee shop: team leadership, stock, cash handling and daily operations.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aarvxvjw9fnw",
+      "source": "Indeed",
+      "category": "Management and team leading",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-24"
     },
     {
       "title": "Assistant Store Manager",
@@ -1897,30 +1901,6 @@
       "first_seen": "2026-11-29"
     },
     {
-      "title": "Assistant Manager (Retail)",
-      "employer": "Zachary Daniels Recruitment (retail client)",
-      "location": "Belfast",
-      "region": "ni",
-      "salary": "Up to £35,000 plus bonus",
-      "salary_gbp": 35000,
-      "contract": "Permanent, full-time",
-      "posted": "2026-11-23",
-      "closes": null,
-      "setting": "mixed",
-      "requirements": [
-        "Previous assistant manager or supervisor experience leading a team",
-        "Fashion, footwear or accessories experience preferred"
-      ],
-      "about": "Assistant manager for a new store of a growing retailer: sales, KPIs, costs, visual merchandising and coaching.",
-      "how_to_apply": "Send your up-to-date CV through the Indeed listing",
-      "url": "https://to.indeed.com/aapbqrbc2bvn",
-      "source": "Indeed",
-      "category": "Management and team leading",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-11-29"
-    },
-    {
       "title": "Store Supervisor (Spar Cadogan)",
       "employer": "77 Retail Ltd",
       "location": "Belfast",
@@ -1943,6 +1923,31 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-29"
+    },
+    {
+      "title": "Assistant Cafe Manager",
+      "employer": "Creative Gardens",
+      "location": "Donaghadee",
+      "region": "ni",
+      "salary": "£15.00 per hour",
+      "salary_gbp": 27300,
+      "contract": "Full-time (35+ hours a week)",
+      "posted": "2026-12-23",
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "Excellent customer service skills",
+        "Supervising cafe staff in a fast-paced setting",
+        "Previous cafe or hospitality experience preferred"
+      ],
+      "about": "Assists the Cafe Manager in a garden centre cafe: supervising staff, serving food and drink and keeping standards high.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aatc4lr9q8zj",
+      "source": "Indeed",
+      "category": "Coffee shop and hospitality",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-24"
     },
     {
       "title": "Shift Leader",
@@ -2085,6 +2090,31 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-11-30"
+    },
+    {
+      "title": "Operations Coordinator",
+      "employer": "Health Matters (Occupational Health) Ltd",
+      "location": "Belfast",
+      "region": "ni",
+      "salary": null,
+      "salary_gbp": null,
+      "contract": "Permanent",
+      "posted": "2026-12-23",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Experience in a busy, fast-paced environment",
+        "Strong organisational, communication and prioritisation skills",
+        "Proactive, hands-on approach"
+      ],
+      "about": "Coordinates occupational health services, clinic schedules and day-to-day operations from the Belfast office, five days a week.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aa7g2nqcxfz2",
+      "source": "Indeed",
+      "category": "Admin and office",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-24"
     },
     {
       "title": "Clinic Administrator",
@@ -2273,6 +2303,57 @@
       "first_seen": "2026-12-01"
     },
     {
+      "title": "Customer Service Coordinator",
+      "employer": "SLS Scientific Laboratory Supplies",
+      "location": "Lisburn",
+      "region": "ni",
+      "salary": "From £27,500",
+      "salary_gbp": 27500,
+      "contract": "Permanent, full-time",
+      "posted": "2026-12-23",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Customer service experience handling orders, queries and returns",
+        "Attention to detail and able to prioritise under pressure",
+        "Strong communication skills"
+      ],
+      "about": "Manages a portfolio of customers for a laboratory supplies company, processing orders, deliveries and returns.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aaqvz8bg7spz",
+      "source": "Indeed",
+      "category": "Customer service",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "title": "Customer Service Advisor",
+      "employer": "My Baggage",
+      "location": "Belfast",
+      "region": "ni",
+      "salary": "£28,000",
+      "salary_gbp": 28000,
+      "contract": "Permanent, full-time (some shifts include weekends)",
+      "posted": "2026-12-22",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "Previous customer service experience, ideally multi-channel",
+        "Confident on the telephone and with web-based systems",
+        "GCSE Maths and English and A-level education",
+        "Eligible to work in the UK"
+      ],
+      "about": "Helps online customers by phone, email and live chat, and provides front-of-house cover at the Belfast office.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aadmzfv2pp8q",
+      "source": "Indeed",
+      "category": "Customer service",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-24"
+    },
+    {
       "title": "Call Centre/Scheduling Assistant",
       "employer": "Specsavers",
       "location": "Ballymena",
@@ -2317,6 +2398,34 @@
       "healthcare": false,
       "gaps": [],
       "first_seen": "2026-12-01"
+    },
+    {
+      "title": "Higher Clerical Officer / Admin (Band 3), Breast Screening",
+      "employer": "Total Care Recruitment (for Southern Health and Social Care Trust)",
+      "location": "Craigavon Area Hospital, Craigavon",
+      "region": "ni",
+      "salary": "£12.75 per hour",
+      "salary_gbp": 24862,
+      "contract": "Temporary, full-time (37.5 hours) until 28 February 2027",
+      "posted": "2026-12-22",
+      "closes": null,
+      "setting": "desk",
+      "requirements": [
+        "4 GCSEs A-C including English plus 1 year's clerical or admin experience, or 2 years' experience",
+        "Experience of word processing",
+        "Full UK driving licence and access to a car",
+        "Accuracy and confidentiality"
+      ],
+      "about": "Clerical and secretarial support for the Breast Screening service, including diaries, appointments and data entry on Trust systems.",
+      "how_to_apply": "Apply on Indeed, or email your CV to careers@totalcarerecruitment.com quoting the job title",
+      "url": "https://to.indeed.com/aacqbdyn9tvj",
+      "source": "Indeed",
+      "category": "Admin and office",
+      "healthcare": false,
+      "gaps": [
+        "Access to a car (the listing asks for one)"
+      ],
+      "first_seen": "2026-12-24"
     },
     {
       "title": "Showroom Host/Receptionist",
@@ -2432,6 +2541,29 @@
       "url": "https://to.indeed.com/aacwjnj6nwy6",
       "source": "Indeed",
       "category": "Management and team leading"
+    },
+    {
+      "title": "Team Leader (Duty Manager)",
+      "employer": "Revolucion de Cuba",
+      "location": "Belfast",
+      "region": "ni",
+      "salary": "£12.95 - £13.10 per hour plus tronc",
+      "salary_gbp": 26936,
+      "contract": "Permanent",
+      "posted": "2026-12-23",
+      "closes": null,
+      "setting": "mixed",
+      "requirements": [
+        "Full criteria on the listing; check before applying"
+      ],
+      "about": "Leads the team and owns the guest experience at a Belfast bar and restaurant venue.",
+      "how_to_apply": "Apply through the Indeed listing",
+      "url": "https://to.indeed.com/aanjqhqwslr2",
+      "source": "Indeed",
+      "category": "Management and team leading",
+      "healthcare": false,
+      "gaps": [],
+      "first_seen": "2026-12-24"
     },
     {
       "title": "Full Time Team Leader",
@@ -2948,31 +3080,6 @@
       "first_seen": "2026-12-01"
     },
     {
-      "title": "Floor Supervisor",
-      "employer": "Asian Station Belfast Ltd",
-      "location": "Belfast",
-      "region": "ni",
-      "salary": "£28,000 - £32,000 per year",
-      "salary_gbp": 28000,
-      "contract": "Permanent",
-      "posted": "2026-11-23",
-      "closes": null,
-      "setting": "mixed",
-      "requirements": [
-        "Clear communication and organisation",
-        "Monitoring standards and responding calmly to issues",
-        "Related supervisory experience helps"
-      ],
-      "about": "Coordinates shop-floor staff and customer orders, handling enquiries and performance reporting in a retail and trade store.",
-      "how_to_apply": "Apply via the Indeed listing",
-      "url": "https://to.indeed.com/aanxzlstbsmx",
-      "source": "Indeed",
-      "category": "Management and team leading",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-12-02"
-    },
-    {
       "title": "Shift Manager",
       "employer": "Greggs",
       "location": "Belfast",
@@ -2990,31 +3097,6 @@
       "how_to_apply": "Apply via the NIJobs listing",
       "url": "https://www.nijobs.com/#shift-manager-greggs",
       "source": "NIJobs alert",
-      "category": "Management and team leading",
-      "healthcare": false,
-      "gaps": [],
-      "first_seen": "2026-12-04"
-    },
-    {
-      "title": "Store Manager",
-      "employer": "Card Factory",
-      "location": "Belfast",
-      "region": "ni",
-      "salary": null,
-      "salary_gbp": null,
-      "contract": "Permanent",
-      "posted": "2026-11-22",
-      "closes": null,
-      "setting": "mixed",
-      "requirements": [
-        "Experience of leading teams",
-        "Strong communication",
-        "Comfortable using systems for daily tasks"
-      ],
-      "about": "Leads a Card Factory shop team day to day, including hiring, coaching, merchandising and payroll.",
-      "how_to_apply": "Apply through the Indeed listing; no fixed closing date",
-      "url": "https://to.indeed.com/aac24x7tcrrv",
-      "source": "Indeed",
       "category": "Management and team leading",
       "healthcare": false,
       "gaps": [],
