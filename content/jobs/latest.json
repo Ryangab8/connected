@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "jobs": [
   {
    "title": "Deputy Store Manager - Ballysillan",
@@ -587,6 +587,31 @@
    "healthcare": false,
    "gaps": [],
    "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Ranger (Industrial 2), Annacloy",
+   "employer": "JDR Recruitment (for a public sector client)",
+   "location": "Annacloy, Downpatrick",
+   "region": "ni",
+   "salary": "£13.75 per hour",
+   "salary_gbp": 28600,
+   "contract": "Temporary, full-time, January to March 2027",
+   "posted": "2026-12-23",
+   "closes": null,
+   "setting": "outdoors",
+   "requirements": [
+    "Experience maintaining sites for public access",
+    "Experience maintaining land or property linked to natural or built heritage",
+    "Full Category B driving licence valid in Northern Ireland"
+   ],
+   "about": "Grounds maintenance, site upkeep and visitor support at a historic monument and heritage site.",
+   "how_to_apply": "Apply through the Indeed listing",
+   "url": "https://to.indeed.com/aavdp2cdcqqs",
+   "source": "Indeed",
+   "category": "Conservation and ecology",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2026-12-30"
   },
   {
    "posted": "2026-12-22",
@@ -1403,6 +1428,29 @@
    "healthcare": false,
    "gaps": [],
    "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Clerical Officer (Grade III)",
+   "employer": "Waterford and Wexford Education and Training Board (via publicjobs.ie)",
+   "location": "Wexford",
+   "region": "ireland",
+   "salary": null,
+   "salary_gbp": null,
+   "contract": "Permanent",
+   "posted": "2026-12-30",
+   "closes": "2027-01-13",
+   "setting": "desk",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Clerical and administrative support in an Education and Training Board office.",
+   "how_to_apply": "Apply through publicjobs.ie",
+   "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/12230-Clerical-Officer-Grade-III/en-GB",
+   "source": "publicjobs.ie",
+   "category": "Civil service",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2026-12-30"
   },
   {
    "posted": "2026-12-10",
@@ -3795,31 +3843,6 @@
    "url": "https://to.indeed.com/aabs7vrcyflj",
    "source": "Indeed",
    "category": "Customer service"
-  },
-  {
-   "title": "Customer Care Advisor",
-   "employer": "Care Comparison",
-   "location": "Remote (UK)",
-   "region": "remote",
-   "salary": "£15 to £18 an hour",
-   "salary_gbp": 31200,
-   "contract": "Temporary, part-time, flexible hours",
-   "posted": "2026-11-29",
-   "closes": null,
-   "setting": "desk",
-   "requirements": [
-    "Customer service or admin experience",
-    "Good phone and written communication",
-    "Quiet home set-up"
-   ],
-   "about": "Home-based customer care for a comparison service.",
-   "how_to_apply": "Apply via the Indeed listing",
-   "url": "https://to.indeed.com/aaxnsjz4z4mt",
-   "source": "Indeed",
-   "category": "Customer service",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-12"
   },
   {
    "salary": "£14.50-£16.00 per hour (15 hours a week)",
@@ -6372,6 +6395,213 @@
    "how_to_apply": "Apply on the NIJobs listing",
    "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Inventory+Executive+Sigmar+Recruitment",
    "source": "NIJobs"
+  },
+  {
+   "title": "Stock Control Administrator",
+   "employer": "Sigmar Recruitment",
+   "location": "Belfast",
+   "region": "ni",
+   "salary": "£27,000 - £28,000 per annum",
+   "salary_gbp": 27000,
+   "contract": "Permanent",
+   "posted": "2026-12-30",
+   "closes": null,
+   "setting": "desk",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Stock control and administration role in Belfast, advertised through a recruiter.",
+   "how_to_apply": "Apply through the NIJobs listing",
+   "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Stock+Control+Administrator+Sigmar+Recruitment",
+   "source": "NIJobs",
+   "category": "Admin and office",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Team Leader / Supervisor",
+   "employer": "Lislea Retail Limited (Maxol Spar Fortwilliam)",
+   "location": "Belfast",
+   "region": "ni",
+   "salary": "From £14 per hour",
+   "salary_gbp": 29120,
+   "contract": "Permanent",
+   "posted": "2026-12-29",
+   "closes": null,
+   "setting": "desk",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Oversee daily store operations, manage team performance and customer experience.",
+   "how_to_apply": "Apply through the Indeed listing",
+   "url": "https://uk.indeed.com/jobs?q=Team+Leader+Supervisor+Maxol+Spar+Fortwilliam&l=Belfast",
+   "source": "Indeed",
+   "category": "Management and team leading",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Operations Supervisor",
+   "employer": "Security Plus Ltd (Pivotal Sec Plus)",
+   "location": "Belfast",
+   "region": "ni",
+   "salary": "£36,000 a year",
+   "salary_gbp": 36000,
+   "contract": "Full-time",
+   "posted": "2026-12-28",
+   "closes": null,
+   "setting": "desk",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Lead and motivate a team running daily cash-processing branch operations.",
+   "how_to_apply": "Apply through the Indeed listing",
+   "url": "https://uk.indeed.com/jobs?q=Operations+Supervisor+Security+Plus+Ltd&l=Belfast",
+   "source": "Indeed",
+   "category": "Management and team leading",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Supervisor",
+   "employer": "Lindt & Sprüngli (U.K.) Limited",
+   "location": "Belfast",
+   "region": "ni",
+   "salary": "£14.05 per hour",
+   "salary_gbp": 29224,
+   "contract": "Not stated",
+   "posted": "2026-12-30",
+   "closes": null,
+   "setting": "desk",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Shop supervisor role working with the store management team on trading and store performance.",
+   "how_to_apply": "Easily apply through the Indeed listing",
+   "url": "https://uk.indeed.com/jobs?q=Supervisor+Lindt+Sprungli&l=Belfast",
+   "source": "Indeed",
+   "category": "Management and team leading",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Store Manager",
+   "employer": "FD Exchange Ltd (CeX)",
+   "location": "Newtownards",
+   "region": "ni",
+   "salary": null,
+   "salary_gbp": null,
+   "contract": "Full-time",
+   "posted": "2026-12-29",
+   "closes": null,
+   "setting": "desk",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Run a CeX store in Newtownards.",
+   "how_to_apply": "Apply through the Indeed listing",
+   "url": "https://uk.indeed.com/jobs?q=Store+Manager+CeX&l=Newtownards",
+   "source": "Indeed",
+   "category": "Management and team leading",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Store Manager",
+   "employer": "Harry Corry Ltd",
+   "location": "Craigavon",
+   "region": "ni",
+   "salary": null,
+   "salary_gbp": null,
+   "contract": "Permanent",
+   "posted": "2026-12-29",
+   "closes": null,
+   "setting": "desk",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Run a Harry Corry store in Craigavon.",
+   "how_to_apply": "Apply through the Indeed listing",
+   "url": "https://uk.indeed.com/jobs?q=Store+Manager+Harry+Corry&l=Craigavon",
+   "source": "Indeed",
+   "category": "Management and team leading",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Retail Store Manager",
+   "employer": "LMD Products Ltd",
+   "location": "Ballymena",
+   "region": "ni",
+   "salary": null,
+   "salary_gbp": null,
+   "contract": "Not stated",
+   "posted": "2026-12-30",
+   "closes": null,
+   "setting": "desk",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Oversee stock management and store administration and lead the retail team.",
+   "how_to_apply": "Easily apply through the Indeed listing",
+   "url": "https://uk.indeed.com/jobs?q=Retail+Store+Manager+LMD+Products&l=Ballymena",
+   "source": "Indeed",
+   "category": "Management and team leading",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Assistant Store Manager (Retail)",
+   "employer": "Boots (Opticians)",
+   "location": "Derry",
+   "region": "ni",
+   "salary": null,
+   "salary_gbp": null,
+   "contract": "Not stated",
+   "posted": "2026-12-30",
+   "closes": null,
+   "setting": "desk",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Lead and inspire a store team as assistant manager in a Boots Opticians store.",
+   "how_to_apply": "Apply through the Indeed listing",
+   "url": "https://uk.indeed.com/jobs?q=Assistant+Store+Manager+Boots&l=Derry",
+   "source": "Indeed",
+   "category": "Management and team leading",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Team Leader",
+   "employer": "Iceland (Strabane)",
+   "location": "Strabane",
+   "region": "ni",
+   "salary": "£11.60 - £12.71 per hour",
+   "salary_gbp": 24128,
+   "contract": "Not stated",
+   "posted": "2026-12-30",
+   "closes": null,
+   "setting": "desk",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Store team leader role focused on sales and product availability.",
+   "how_to_apply": "Apply through the Indeed listing",
+   "url": "https://uk.indeed.com/jobs?q=Team+Leader+Iceland&l=Strabane",
+   "source": "Indeed",
+   "category": "Retail and shop work",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2026-12-30"
   }
  ]
 }
