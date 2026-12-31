@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "jobs": [
   {
    "title": "Deputy Store Manager - Ballysillan",
@@ -861,31 +861,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "title": "Aseptic Assistant",
-   "employer": "Quantum Pharmaceutical",
-   "location": "Belfast",
-   "region": "ni",
-   "salary": null,
-   "salary_gbp": null,
-   "contract": "Full-time",
-   "posted": "2026-11-30",
-   "closes": null,
-   "setting": "desk",
-   "requirements": [
-    "Attention to detail",
-    "Follow SOPs and GMP strictly",
-    "Comfortable with monitoring systems and documentation"
-   ],
-   "about": "Cleanroom support for aseptic manufacturing, with environmental monitoring and quality checks.",
-   "how_to_apply": "Apply via the Indeed listing",
-   "url": "https://to.indeed.com/aaztpwtmrsfl",
-   "source": "Indeed",
-   "category": "Environmental and lab",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-01"
-  },
-  {
    "title": "Quality Control Technician",
    "employer": "Biopax Limited",
    "location": "Belfast",
@@ -1146,6 +1121,31 @@
    "source": "NIJobs"
   },
   {
+   "region": "ni",
+   "salary": "£30,000 - £34,000 per annum (advertised for the Lab Technician and Trainee Lab Technician posts together)",
+   "salary_gbp": 30000,
+   "contract": "Permanent",
+   "closes": null,
+   "setting": "mixed",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2026-12-31",
+   "source": "NIJobs alert",
+   "title": "Trainee Lab Technician",
+   "employer": "Haughey Recruitment (for a manufacturer)",
+   "location": "Cookstown, County Tyrone",
+   "posted": "2026-12-21",
+   "requirements": [
+    "Minimum of 4 GCSEs (A-C) including Maths and English",
+    "Enthusiastic, motivated and keen to learn",
+    "Day or evening shift patterns"
+   ],
+   "about": "Trainee post in the laboratory of a Cookstown manufacturer, supporting testing and chemical laboratory work; the same advert also covers a more senior Lab Technician post that she would not meet.",
+   "how_to_apply": "Contact Haughey Recruitment through the NIJobs listing",
+   "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Trainee+Lab+Technician+Haughey+Recruitment",
+   "category": "Environmental and lab"
+  },
+  {
    "title": "Environmental Scientific Officer - Lisburn",
    "employer": "NIEA via JDR Recruitment",
    "location": "Hybrid: Lisburn (NIEA), office days not stated",
@@ -1377,29 +1377,6 @@
    "about": "Executive-grade administrative post in an Irish statutory body.",
    "how_to_apply": "Apply through publicjobs.ie",
    "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11757-Executive-Officer/en-GB",
-   "source": "publicjobs.ie",
-   "category": "Civil service",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-16"
-  },
-  {
-   "title": "Clerical Officer Grade III (Services to Business)",
-   "employer": "Waterford and Wexford Education and Training Board (via publicjobs.ie)",
-   "location": "Waterford City",
-   "region": "ireland",
-   "salary": null,
-   "salary_gbp": null,
-   "contract": "Permanent",
-   "posted": "2026-12-15",
-   "closes": "2026-12-30",
-   "setting": "desk",
-   "requirements": [
-    "Full criteria at careers.wwetb.ie (job 612); check eligibility before applying"
-   ],
-   "about": "Entry-grade clerical post in an Irish education and training board.",
-   "how_to_apply": "Apply through publicjobs.ie",
-   "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11741-Clerical-Officer-Grade-III-Services-to-Business/en-GB",
    "source": "publicjobs.ie",
    "category": "Civil service",
    "healthcare": false,
@@ -2889,31 +2866,6 @@
    "category": "Coffee shop and hospitality"
   },
   {
-   "salary": "Competitive (not stated)",
-   "salary_gbp": null,
-   "contract": "Casual, full-time hours",
-   "closes": "2026-12-30",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-20",
-   "title": "F&B Assistant",
-   "employer": "The Bedford Hotel Belfast",
-   "location": "Belfast city centre",
-   "region": "ni",
-   "posted": "2026-11-30",
-   "setting": "mixed",
-   "requirements": [
-    "Previous food and beverage experience, ideally in a hotel",
-    "Strong customer service",
-    "Flexible shifts including evenings and weekends"
-   ],
-   "about": "Restaurant and cafe bar service in a new boutique hotel.",
-   "how_to_apply": "Apply through the Indeed listing; closing date 30 December 2026",
-   "url": "https://to.indeed.com/aa7bqlm6p4fp",
-   "source": "Indeed",
-   "category": "Coffee shop and hospitality"
-  },
-  {
    "title": "Assistant Store Manager",
    "employer": "Connexus UK",
    "location": "Armagh",
@@ -3069,31 +3021,6 @@
    "how_to_apply": "Apply through the listing link; check the closing date and criteria on the listing.",
    "url": "https://www.nijobs.com/#retail-supervisor-screwfix",
    "source": "NIJobs job alert email",
-   "category": "Management and team leading",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "title": "Retail Store Manager",
-   "employer": "The Works Stores Ltd",
-   "location": "Belfast",
-   "region": "ni",
-   "salary": null,
-   "salary_gbp": null,
-   "contract": "Permanent, 40 hours",
-   "posted": "2026-11-30",
-   "closes": null,
-   "setting": "desk",
-   "requirements": [
-    "Proven experience in a retail management role",
-    "Strong leadership and people development skills",
-    "Confident using data to inform decisions"
-   ],
-   "about": "Lead a Belfast store team, store performance, stock and health and safety compliance.",
-   "how_to_apply": "Apply via the Indeed listing",
-   "url": "https://to.indeed.com/aa8zk2byvrnf",
-   "source": "Indeed",
    "category": "Management and team leading",
    "healthcare": false,
    "gaps": [],
@@ -3361,24 +3288,23 @@
   },
   {
    "title": "Recruitment Administrator",
-   "employer": "Belfast recruitment company (name not shown)",
+   "employer": "CJB Resourcing Ltd",
    "location": "Belfast",
    "region": "ni",
-   "salary": "£27,000 per year",
+   "salary": "£27,000",
    "salary_gbp": 27000,
-   "contract": "Full-time, permanent",
-   "posted": "2026-11-30",
+   "contract": "Permanent, full-time",
+   "posted": "2026-12-18",
    "closes": null,
    "setting": "desk",
    "requirements": [
-    "Confident speaking to people by phone",
-    "Organised, able to manage several tasks",
-    "No recruitment or office experience needed",
-    "Available for 2 weeks of training in Edinburgh"
+    "No recruitment or office experience needed; hospitality, retail or customer-service background welcome",
+    "Immediate availability",
+    "Able to attend 2 weeks of training in Edinburgh"
    ],
-   "about": "Phones and follows up candidates, arranges interviews and keeps recruitment records up to date.",
+   "about": "Recruitment administrator role in Belfast making candidate calls, arranging interviews and keeping recruitment records up to date.",
    "how_to_apply": "Apply via the Indeed listing",
-   "url": "https://to.indeed.com/aajswxwl2kkw",
+   "url": "https://to.indeed.com/aacswsvh2vvl",
    "source": "Indeed",
    "category": "Admin and office",
    "healthcare": false,
@@ -3481,31 +3407,6 @@
    "healthcare": false,
    "gaps": [],
    "first_seen": "2026-12-04"
-  },
-  {
-   "title": "Internal Sales/Customer Service Person",
-   "employer": "Antifriction Components Limited",
-   "location": "Belfast",
-   "region": "ni",
-   "salary": "From £12.71 per hour",
-   "salary_gbp": null,
-   "contract": "Permanent, full-time",
-   "posted": "2026-11-30",
-   "closes": null,
-   "setting": "desk",
-   "requirements": [
-    "Strong administrative and IT skills",
-    "High attention to detail",
-    "Interest in sales and customer service"
-   ],
-   "about": "Customer support, internal sales, order tracking and light warehouse duties at a Belfast branch.",
-   "how_to_apply": "Apply via the Indeed listing",
-   "url": "https://to.indeed.com/aamh62wnxsw8",
-   "source": "Indeed",
-   "category": "Customer service",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-01"
   },
   {
    "title": "Customer Service Administrator",
@@ -3941,30 +3842,6 @@
    "about": "Operations team admin role supporting occupational health clinicians and clients: client documents, reviewing reports and phone support.",
    "how_to_apply": "Apply through the Indeed listing",
    "url": "https://to.indeed.com/aanz2nmk88st",
-   "source": "Indeed",
-   "category": "Admin and office"
-  },
-  {
-   "salary": "£28,000 - £30,000",
-   "salary_gbp": 28000,
-   "closes": null,
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-09",
-   "posted": "2026-11-30",
-   "title": "Service Administrator",
-   "employer": "Blackfox Solutions (for a specialist engineering firm)",
-   "location": "Lisburn",
-   "region": "ni",
-   "contract": "Permanent, full-time (Mon-Thu 8am-4:30pm, Fri to 4pm)",
-   "setting": "desk",
-   "requirements": [
-    "Experience gained in a similar role",
-    "Confident IT and communication skills"
-   ],
-   "about": "Coordinate service requests between engineers and commercial customers across Ireland, plus invoicing, quality records and stock control.",
-   "how_to_apply": "Apply through the Indeed listing",
-   "url": "https://to.indeed.com/aajrht969jvf",
    "source": "Indeed",
    "category": "Admin and office"
   },
@@ -6418,6 +6295,78 @@
    "healthcare": false,
    "gaps": [],
    "first_seen": "2026-12-30"
+  },
+  {
+   "region": "ni",
+   "salary": "£24,800 - £25,500 per year",
+   "salary_gbp": 24800,
+   "contract": "Full-time",
+   "closes": null,
+   "setting": "desk",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2026-12-31",
+   "source": "Indeed",
+   "title": "Administrative Assistant",
+   "employer": "Craigavon TV Service Centre Ltd",
+   "location": "Lurgan, County Armagh",
+   "posted": "2026-12-22",
+   "requirements": [
+    "Excellent customer service and attention to detail",
+    "Computer literate with Office software",
+    "A-level or equivalent education",
+    "Training provided"
+   ],
+   "about": "Customer contact by phone, email and messaging, updating repair systems and handling spare parts orders for a TV repair business.",
+   "how_to_apply": "Apply via the Indeed listing",
+   "url": "https://to.indeed.com/aa7shhvrnzyl",
+   "category": "Admin and office"
+  },
+  {
+   "region": "ni",
+   "salary": null,
+   "salary_gbp": null,
+   "contract": null,
+   "closes": null,
+   "setting": "desk",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2026-12-31",
+   "source": "LinkedIn alert",
+   "title": "People Administrator",
+   "employer": "Alternative Heat Ltd",
+   "location": "Banbridge, County Down",
+   "posted": "2026-12-30",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Administration role in the people (HR) team at a Banbridge manufacturer, listed via the LinkedIn alert.",
+   "how_to_apply": "Apply on the LinkedIn listing",
+   "url": "https://www.linkedin.com/jobs/view/4482065185",
+   "category": "Admin and office"
+  },
+  {
+   "region": "ni",
+   "salary": null,
+   "salary_gbp": null,
+   "contract": null,
+   "closes": null,
+   "setting": "desk",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2026-12-31",
+   "source": "LinkedIn alert",
+   "title": "Sales Support Administrator",
+   "employer": "Forest Feast",
+   "location": "Portadown, County Armagh",
+   "posted": "2026-12-30",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Sales support and office administration role at a Portadown food company, listed via the LinkedIn alert.",
+   "how_to_apply": "Apply on the LinkedIn listing",
+   "url": "https://www.linkedin.com/jobs/view/4506684632",
+   "category": "Admin and office"
   },
   {
    "title": "Team Leader / Supervisor",
