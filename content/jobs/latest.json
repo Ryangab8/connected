@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "jobs": [
   {
    "title": "Deputy Store Manager - Ballysillan",
@@ -394,29 +394,6 @@
    "first_seen": "2026-12-18"
   },
   {
-   "salary": "£28,940 to £30,898",
-   "salary_gbp": 28940,
-   "closes": "2026-12-31",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-10",
-   "title": "Peatland Project Officer (2 posts)",
-   "employer": "RSPB (with Esmée Fairbairn Foundation and NIEA)",
-   "location": "Flexible within Northern Ireland",
-   "region": "ni",
-   "contract": "Not stated",
-   "posted": "2026-12-22",
-   "setting": "outdoors",
-   "requirements": [
-    "Full criteria on the listing; check before applying"
-   ],
-   "about": "Fieldwork-based peatland surveys and work with landowners on a peatland restoration project in Northern Ireland.",
-   "how_to_apply": "Apply via the RSPB vacancies page (contact on the listing: Maria Mulholland)",
-   "url": "https://www.nienvironmentlink.org/opportunities/rspb-peatland-project-officer-x2/",
-   "source": "NI Environment Link",
-   "category": "Conservation and ecology"
-  },
-  {
    "title": "PeacePlus Nature Lough Neagh Ranger",
    "employer": "Lough Neagh Partnership",
    "location": "Ballyronan, Lough Neagh",
@@ -467,32 +444,6 @@
    "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11480-Biodiversity-Officer/en-GB",
    "source": "publicjobs.ie",
    "category": "Conservation and ecology"
-  },
-  {
-   "title": "Biodiversity Officer (one-year temporary)",
-   "employer": "The Heritage Council",
-   "location": "Kilkenny City, Co. Kilkenny (blended working offered)",
-   "region": "ireland",
-   "salary": null,
-   "salary_gbp": null,
-   "contract": "Fixed term, one year",
-   "posted": "2026-12-02",
-   "closes": "2026-12-31",
-   "setting": "mixed",
-   "requirements": [
-    "Essential criteria are in the candidate booklet on the listing; check before applying",
-    "Duties: local biodiversity action plans, biodiversity officer network, hedgerow research and policy, County Biodiversity Areas, a bat roost in Co. Clare"
-   ],
-   "about": "One-year post in the Heritage Council's Climate, Biodiversity and Local Heritage team supporting local biodiversity plans and hedgerow policy.",
-   "how_to_apply": "Email a cover letter (max two pages) and CV to cconnelly@heritagecouncil.ie with the role title in the subject, by 5pm on 31 December 2026; also on publicjobs.ie, vacancy 11354",
-   "url": "https://www.heritagecouncil.ie/news/jobs/biodiversity-officer-with-the-heritage-council",
-   "source": "heritagecouncil.ie / publicjobs.ie",
-   "category": "Conservation and ecology",
-   "healthcare": false,
-   "gaps": [
-    "Essential criteria not yet checked; read the candidate booklet (the listing mentions an experienced candidate could take a bigger role)"
-   ],
-   "first_seen": "2026-12-04"
   },
   {
    "salary": null,
@@ -737,32 +688,6 @@
    "how_to_apply": "Apply via NIJobs (search for the job title and employer)",
    "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Laboratory+Technician+Precision+Analysis",
    "source": "NIJobs alert",
-   "category": "Environmental and lab"
-  },
-  {
-   "posted": "2026-12-22",
-   "closes": "2026-12-31",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-19",
-   "title": "Serum Formulation Scientist",
-   "employer": "Randox Laboratories Ltd",
-   "location": "Antrim, County Antrim (Randox Science Park)",
-   "region": "ni",
-   "salary": "£28,000 to £30,000 per annum",
-   "salary_gbp": 28000,
-   "contract": "Permanent, full-time (40 hours; 7am to 5.40pm Monday to Thursday, occasional night shift)",
-   "setting": "mixed",
-   "requirements": [
-    "Bachelor's degree in chemistry or a life science subject",
-    "Attention to detail and strong numerical skills for scientific calculations",
-    "Able to run laboratory equipment and analytical instruments",
-    "Flexible start and finish times; occasional night shift"
-   ],
-   "about": "Formulates and filters serum-based quality control products in a lab, following SOPs and keeping accurate formulation records.",
-   "how_to_apply": "Apply on the Randox careers page (reached through the NIJobs listing)",
-   "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Serum+Formulation+Scientist+Randox+Laboratories+Ltd",
-   "source": "NIJobs recommendation email",
    "category": "Environmental and lab"
   },
   {
@@ -1146,6 +1071,29 @@
    "category": "Environmental and lab"
   },
   {
+   "title": "Quality Lab Technician (Coca-Cola site)",
+   "employer": "Industrial Temps",
+   "location": "Lisburn",
+   "region": "ni",
+   "salary": "£14.95 - £17.94 per hour",
+   "salary_gbp": 29152,
+   "contract": "Temporary",
+   "posted": null,
+   "closes": null,
+   "setting": "mixed",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Quality laboratory technician role at a Coca-Cola site, advertised through NIJobs by Industrial Temps.",
+   "how_to_apply": "Search for the job on NIJobs",
+   "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Quality+Lab+Technician+Industrial+Temps",
+   "source": "NIJobs alert",
+   "category": "Environmental and lab",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2027-01-01"
+  },
+  {
    "title": "Environmental Scientific Officer - Lisburn",
    "employer": "NIEA via JDR Recruitment",
    "location": "Hybrid: Lisburn (NIEA), office days not stated",
@@ -1197,30 +1145,6 @@
     "One year of post-graduate scientific experience (her AFBI internship and tree nursery volunteering may count; check)"
    ],
    "first_seen": "2026-12-05"
-  },
-  {
-   "title": "Clerical Officer",
-   "employer": "Education Authority (Northern Ireland)",
-   "location": "Moira",
-   "region": "ni",
-   "salary": null,
-   "salary_gbp": null,
-   "contract": "Full-time (flexible term-time options)",
-   "posted": "2026-12-01",
-   "closes": null,
-   "setting": "desk",
-   "requirements": [
-    "5 GCSEs A*-C incl. English and Maths, or 3 years' admin/clerical experience",
-    "Proficient in Word, Excel, PowerPoint, Outlook"
-   ],
-   "about": "Entry-level clerical and office administration post with the Education Authority.",
-   "how_to_apply": "Apply via the LinkedIn listing; address each criterion on the form",
-   "url": "https://www.linkedin.com/jobs/view/4495977358",
-   "source": "LinkedIn alert",
-   "category": "Civil service",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-04"
   },
   {
    "title": "Executive Officer, Licensing",
@@ -1382,29 +1306,6 @@
    "healthcare": false,
    "gaps": [],
    "first_seen": "2026-12-16"
-  },
-  {
-   "title": "Clerical Officer (temporary)",
-   "employer": "Carlow County Council",
-   "location": "Carlow",
-   "region": "ireland",
-   "salary": null,
-   "salary_gbp": null,
-   "contract": "Temporary",
-   "posted": "2026-12-10",
-   "closes": "2026-12-31",
-   "setting": "desk",
-   "requirements": [
-    "Full criteria on the listing; check before applying"
-   ],
-   "about": "Entry clerical grade in a county council; full criteria on carlow.ie/job-vacancies.",
-   "how_to_apply": "Apply through publicjobs.ie, vacancy ID 9416",
-   "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/xf-e745081db54d/candidate/so/pm/1/pl/3/opp/9416-Temporary-Clerical-Officer/en-GB",
-   "source": "publicjobs.ie",
-   "category": "Civil service",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-17"
   },
   {
    "title": "Clerical Officer (Grade III)",
@@ -2725,29 +2626,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "title": "Shift Supervisor",
-   "employer": "Starbucks Northern Ireland",
-   "location": "Banbridge",
-   "region": "ni",
-   "salary": "£13.25 - £14.00 an hour",
-   "salary_gbp": null,
-   "contract": "Not stated",
-   "posted": "2026-12-01",
-   "closes": null,
-   "setting": "desk",
-   "requirements": [
-    "Full criteria on the listing; check before applying"
-   ],
-   "about": "Leads a shift team, drives sales and keeps safety protocols.",
-   "how_to_apply": "Easy apply on Indeed",
-   "url": "https://uk.indeed.com/jobs?q=Shift+Supervisor+Starbucks&l=Banbridge",
-   "source": "Indeed alert",
-   "category": "Coffee shop and hospitality",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-04"
-  },
-  {
    "title": "Crowne Plaza Belfast - Breakfast Supervisor",
    "employer": "Andras Hotels",
    "location": "Belfast",
@@ -3050,31 +2928,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "title": "Store Manager",
-   "employer": "Card Factory",
-   "location": "Lisburn",
-   "region": "ni",
-   "salary": null,
-   "salary_gbp": null,
-   "contract": "Permanent",
-   "posted": "2026-12-01",
-   "closes": null,
-   "setting": "mixed",
-   "requirements": [
-    "Experience of leading teams",
-    "Strong communication",
-    "Comfortable using systems for daily tasks"
-   ],
-   "about": "Leads a Card Factory shop team day to day, including hiring, coaching, merchandising and payroll.",
-   "how_to_apply": "Apply through the Indeed listing; no fixed closing date",
-   "url": "https://to.indeed.com/aasz82vy87cb",
-   "source": "Indeed",
-   "category": "Management and team leading",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-04"
-  },
-  {
    "title": "Shift Lead (NI)",
    "employer": "B&Q",
    "location": "Newtownabbey",
@@ -3312,32 +3165,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "title": "Clerical Officer (temporary)",
-   "employer": "Kennedy Recruitment (public sector client)",
-   "location": "Belfast",
-   "region": "ni",
-   "salary": "£13.05 per hour",
-   "salary_gbp": null,
-   "contract": "Full-time, temporary (13 weeks initially)",
-   "posted": "2026-12-01",
-   "closes": null,
-   "setting": "desk",
-   "requirements": [
-    "At least one year in a similar role",
-    "Four GCSEs including Maths and English",
-    "Beginner-level IT and Microsoft Office",
-    "Basic Access NI check"
-   ],
-   "about": "Answers calls and inboxes, triages work and maintains databases for a public sector team.",
-   "how_to_apply": "Apply via the Indeed listing or call Kennedy Recruitment on 028 9033 0555",
-   "url": "https://to.indeed.com/aat9tq689qpf",
-   "source": "Indeed",
-   "category": "Admin and office",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-02"
-  },
-  {
    "title": "Trade Counter Administrator & Storeperson",
    "employer": "TRP The Right People (agency, for a client)",
    "location": "Lisburn",
@@ -3478,32 +3305,6 @@
    "url": "https://to.indeed.com/aax24pmyp88v",
    "source": "Indeed",
    "category": "Management and team leading"
-  },
-  {
-   "salary": "£14.59 per hour",
-   "salary_gbp": 28072,
-   "posted": "2026-12-01",
-   "closes": null,
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-06",
-   "requirements": [
-    "5 GCSEs including English and Maths",
-    "2 years in a customer service role",
-    "Experience handling payments",
-    "Full UK driving licence"
-   ],
-   "region": "ni",
-   "title": "Customer Advisor (fixed term)",
-   "employer": "Hays (public sector client)",
-   "location": "Carrickfergus",
-   "contract": "Fixed term, full-time (37 hours)",
-   "setting": "desk",
-   "about": "Front-line customer service, payments and records for a public sector organisation.",
-   "how_to_apply": "Apply through the Indeed listing",
-   "url": "https://to.indeed.com/aapfrvclnz9s",
-   "source": "Indeed",
-   "category": "Customer service"
   },
   {
    "salary": "£26,500 to £30,000",
@@ -4064,52 +3865,6 @@
    "first_seen": "2026-12-16"
   },
   {
-   "salary": "£27,485 to £30,162 (Band 4)",
-   "salary_gbp": 27485,
-   "contract": "Permanent, full-time",
-   "closes": "2026-12-31",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-20",
-   "title": "Administration Officer CAAS - Band 4",
-   "employer": "Belfast Health and Social Care Trust",
-   "location": "Belfast (Everton Centre, Dept of Clinical Psychology)",
-   "region": "ni",
-   "posted": "2026-12-19",
-   "setting": "desk",
-   "requirements": [
-    "Full criteria on the listing; check before applying"
-   ],
-   "about": "Administrative support for the Department of Clinical Psychology at the Belfast Trust.",
-   "how_to_apply": "Online application through the Belfast Trust recruitment portal (save the job description before applying)",
-   "url": "https://www.linkedin.com/jobs/view/4502025513",
-   "source": "LinkedIn job alert email",
-   "category": "Admin and office"
-  },
-  {
-   "salary": "£24,937 to £26,598 (Band 3)",
-   "salary_gbp": 24937,
-   "contract": "Waiting list for permanent, temporary or part-time posts",
-   "closes": "2026-12-31",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-20",
-   "title": "Waiting List - Higher Clerical Officer, Estates - Band 3",
-   "employer": "Belfast Health and Social Care Trust",
-   "location": "Belfast",
-   "region": "ni",
-   "posted": "2026-12-17",
-   "setting": "desk",
-   "requirements": [
-    "Full criteria on the listing; check before applying"
-   ],
-   "about": "Clerical and administrative support in the Trust's Estates team; applications create a waiting list.",
-   "how_to_apply": "Online application through the Belfast Trust recruitment portal (save the job description before applying)",
-   "url": "https://www.linkedin.com/jobs/view/4502015910",
-   "source": "LinkedIn job alert email",
-   "category": "Admin and office"
-  },
-  {
    "salary": "£27,000 pro rata",
    "salary_gbp": null,
    "contract": "Temporary, part-time (22.5 hours, 3 days a week), start January 2027",
@@ -4350,31 +4105,6 @@
    "about": "Runs a furniture-service branch combining retail, sales and admin.",
    "how_to_apply": "Apply via the Indeed listing",
    "url": "https://to.indeed.com/aafddhspbwhw",
-   "source": "Indeed",
-   "category": "Management and team leading",
-   "healthcare": false,
-   "gaps": [],
-   "first_seen": "2026-12-12"
-  },
-  {
-   "title": "Supervisor",
-   "employer": "Smiggle",
-   "location": "Belfast",
-   "region": "ni",
-   "salary": "Not stated",
-   "salary_gbp": null,
-   "contract": "Permanent, 24 hours a week",
-   "posted": "2026-12-01",
-   "closes": null,
-   "setting": "desk",
-   "requirements": [
-    "Supervisory and customer service experience",
-    "Stock control",
-    "Visual merchandising"
-   ],
-   "about": "Supervises the shop floor, stock control and visual merchandising.",
-   "how_to_apply": "Apply via the Indeed listing",
-   "url": "https://to.indeed.com/aaymxjxgt6rj",
    "source": "Indeed",
    "category": "Management and team leading",
    "healthcare": false,
@@ -6551,6 +6281,144 @@
    "healthcare": false,
    "gaps": [],
    "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Administrative Assistant, Payroll (Grade 3)",
+   "employer": "University of Galway",
+   "location": "Galway City",
+   "region": "ireland",
+   "salary": null,
+   "salary_gbp": null,
+   "contract": "Permanent",
+   "posted": null,
+   "closes": "2027-01-07",
+   "setting": "desk",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Payroll administration post at the University of Galway, advertised on publicjobs.ie.",
+   "how_to_apply": "Apply online on publicjobs.ie",
+   "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/12127-Administrative-Assistant-Payroll-Grade-3-1-FTE-Permanent/en-GB",
+   "source": "publicjobs.ie",
+   "category": "Admin and office",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Store Manager",
+   "employer": "Poundland",
+   "location": "Dungannon",
+   "region": "ni",
+   "salary": "Up to £37,000",
+   "salary_gbp": 37000,
+   "contract": "Permanent",
+   "posted": null,
+   "closes": null,
+   "setting": "mixed",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Lead a Poundland store and its team in Dungannon.",
+   "how_to_apply": "Apply through the LinkedIn/Indeed listing",
+   "url": "https://uk.indeed.com/rc/clk/dl?jk=a69540a5f396d2cd",
+   "source": "Indeed alert",
+   "category": "Management and team leading",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Store Manager",
+   "employer": "Clarks",
+   "location": "Belfast",
+   "region": "ni",
+   "salary": null,
+   "salary_gbp": null,
+   "contract": "Permanent",
+   "posted": null,
+   "closes": null,
+   "setting": "mixed",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Manage the Clarks full-price store in Belfast.",
+   "how_to_apply": "Apply through the LinkedIn listing",
+   "url": "https://www.linkedin.com/jobs/view/4490298482/",
+   "source": "LinkedIn alert",
+   "category": "Management and team leading",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Assistant Manager - Victoria Square",
+   "employer": "Hollister",
+   "location": "Belfast",
+   "region": "ni",
+   "salary": null,
+   "salary_gbp": null,
+   "contract": "Permanent",
+   "posted": null,
+   "closes": null,
+   "setting": "mixed",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Assistant manager at the Hollister store in Victoria Square, Belfast.",
+   "how_to_apply": "Apply through the LinkedIn listing",
+   "url": "https://www.linkedin.com/jobs/view/4506219355/",
+   "source": "LinkedIn alert",
+   "category": "Management and team leading",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Assistant Store Manager",
+   "employer": "Argento",
+   "location": "Craigavon",
+   "region": "ni",
+   "salary": "£28,704",
+   "salary_gbp": 28704,
+   "contract": "Permanent",
+   "posted": null,
+   "closes": null,
+   "setting": "mixed",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Assistant store manager role at Argento in Craigavon.",
+   "how_to_apply": "Apply through the Indeed listing",
+   "url": "https://uk.indeed.com/rc/clk/dl?jk=606060f8da414d7f",
+   "source": "Indeed alert",
+   "category": "Management and team leading",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Shift Leader - Carnegie Street",
+   "employer": "Tesco",
+   "location": "Craigavon",
+   "region": "ni",
+   "salary": "From £15.59 per hour",
+   "salary_gbp": 30400,
+   "contract": "Permanent",
+   "posted": null,
+   "closes": null,
+   "setting": "mixed",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Shift leader at the Tesco store on Carnegie Street, Craigavon.",
+   "how_to_apply": "Apply through the Indeed listing",
+   "url": "https://uk.indeed.com/rc/clk/dl?jk=a3a008d9a53afce8",
+   "source": "Indeed alert",
+   "category": "Management and team leading",
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2027-01-01"
   }
  ]
 }
