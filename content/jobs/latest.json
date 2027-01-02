@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "jobs": [
   {
    "title": "Deputy Store Manager - Ballysillan",
@@ -337,6 +337,32 @@
     "Check right to work in the Republic of Ireland"
    ],
    "first_seen": "2026-12-12"
+  },
+  {
+   "salary": null,
+   "salary_gbp": null,
+   "closes": null,
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2027-01-02",
+   "title": "Seasonal Ecologist (Survey Assistant), Dublin and Cork",
+   "employer": "Jacobs",
+   "location": "Dublin or Cork (field-based, overnight stays covered)",
+   "region": "ireland",
+   "contract": "Zero-hours, seasonal from April",
+   "posted": "2026-12-10",
+   "setting": "outdoors",
+   "requirements": [
+    "Enthusiasm for wildlife or ecology",
+    "Organised and dependable; happy to work away from home",
+    "Driving licence",
+    "Right to work in the UK"
+   ],
+   "about": "Seasonal survey assistant supporting Jacobs ecologists on bat, bird, badger, newt and botany surveys across Ireland; degree in ecology is desirable, not essential.",
+   "how_to_apply": "Apply through the Indeed listing",
+   "url": "https://to.indeed.com/aavvrgzsbvhx",
+   "source": "Indeed",
+   "category": "Conservation and ecology"
   },
   {
    "title": "Sustainable Farming Officer (NI)",
@@ -6306,6 +6332,56 @@
    "first_seen": "2027-01-01"
   },
   {
+   "salary": "From £26,422.50 per year",
+   "salary_gbp": 26422,
+   "closes": null,
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2027-01-02",
+   "title": "Cargo Office Administrator",
+   "employer": "Swissport",
+   "location": "Belfast",
+   "region": "ni",
+   "contract": "Permanent, full-time, Monday to Friday 8am-4pm",
+   "posted": "2026-12-31",
+   "setting": "desk",
+   "requirements": [
+    "Admin and clerical experience",
+    "Accurate paperwork and record keeping",
+    "Happy to do light warehouse duties"
+   ],
+   "about": "Mostly admin and paperwork for air cargo, with reception duties and some light warehouse work.",
+   "how_to_apply": "Apply through the Indeed listing",
+   "url": "https://to.indeed.com/aaplx2866xxc",
+   "source": "Indeed",
+   "category": "Admin and office"
+  },
+  {
+   "salary": "£15,000 per year (part-time)",
+   "salary_gbp": 15000,
+   "closes": null,
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2027-01-02",
+   "title": "Administration Assistant (part-time, remote)",
+   "employer": "Noetic Media Group",
+   "location": "Remote (UK)",
+   "region": "remote",
+   "contract": "Part-time",
+   "posted": "2026-12-22",
+   "setting": "desk",
+   "requirements": [
+    "Previous admin or office support experience",
+    "Confident with Excel, Word and PowerPoint",
+    "Familiarity with CRM platforms"
+   ],
+   "about": "Part-time admin support to senior leadership: calendars, records, data management and research.",
+   "how_to_apply": "Apply through the Indeed listing",
+   "url": "https://to.indeed.com/aaxvt9s7j7zp",
+   "source": "Indeed",
+   "category": "Admin and office"
+  },
+  {
    "title": "Store Manager",
    "employer": "Poundland",
    "location": "Dungannon",
@@ -6419,6 +6495,29 @@
    "healthcare": false,
    "gaps": [],
    "first_seen": "2027-01-01"
+  },
+  {
+   "salary": null,
+   "salary_gbp": null,
+   "closes": null,
+   "healthcare": false,
+   "gaps": [],
+   "first_seen": "2027-01-02",
+   "title": "Assistant Store Manager",
+   "employer": "Matalan",
+   "location": "Newtownabbey",
+   "region": "ni",
+   "contract": "Permanent",
+   "posted": "2027-01-02",
+   "setting": "mixed",
+   "requirements": [
+    "Full criteria on the listing; check before applying"
+   ],
+   "about": "Support the store manager with running the shop floor, stock and the team.",
+   "how_to_apply": "Apply through the NIJobs listing",
+   "url": "https://www.nijobs.com/ShowResults.aspx?Keywords=Assistant+Store+Manager+Matalan",
+   "source": "NIJobs alert",
+   "category": "Management and team leading"
   }
  ]
 }
